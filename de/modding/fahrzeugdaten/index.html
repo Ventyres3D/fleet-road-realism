@@ -5690,6 +5690,7 @@ leg_extend_step: 0.051846
 <p>Bild der Animation, an dem dieses Bein fertig eingeschwenkt ist (aufsteigend; das Bein davor endet dort, wo dieses beginnt)</p>
 <h5 id="leg_anim_lock-bild"><code>leg_anim_lock: &lt;Bild&gt;</code><a class="headerlink" href="#leg_anim_lock-bild" title="Permanent link">&para;</a></h5>
 <p>letztes Bild der Animation (Ende der Sicherungen nach dem letzten Bein)</p>
+<p>Optional: Hat die Animation keinen eigenen Sicherungs-Abschnitt (jedes Bein sichert sich selbst), den Eintrag weglassen – die Animation endet dann am letzten leg_anim_frame[].</p>
 <h5 id="leg_extend_max-m"><code>leg_extend_max: &lt;m&gt;</code><a class="headerlink" href="#leg_extend_max-m" title="Permanent link">&para;</a></h5>
 <p>ganzer Auszug (so steht das Bein im Modell)</p>
 <h5 id="leg_extend_max_rest-m"><code>leg_extend_max_rest: &lt;m&gt;</code><a class="headerlink" href="#leg_extend_max_rest-m" title="Permanent link">&para;</a></h5>
@@ -6386,7 +6387,9 @@ foot_bone[]: 22
 foot_bone[]: 21
 
 # Bild, an dem das Bein eingeschwenkt ist / Ende der Sicherungen
+# (leg_anim_lock nur, wenn die Sicherungen einen eigenen Abschnitt haben)
 # Frame at which the leg is swung in / end of the safety catches
+# (leg_anim_lock only if the safety catches have their own section)
 leg_anim_frame[]: 24
 leg_anim_frame[]: 48
 leg_anim_frame[]: 68
