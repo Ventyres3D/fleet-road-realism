@@ -5223,11 +5223,11 @@ die .sii, deren Name mit "chassis" beginnt)
 <p>Zahl der Zylinder; bestimmt den Takt der Schläge (Drehzahl / 60 x Zylinder / 2 je Sekunde)</p>
 <p><em>Standard: 6</em></p>
 <h5 id="knock_strength-0-3"><code>knock_strength: &lt;0 - 3&gt;</code><a class="headerlink" href="#knock_strength-0-3" title="Permanent link">&para;</a></h5>
-<p>Stärke des Nagelns (und des unrunden Laufs) für diesen Motor, 1 = normal, 0.5 = halb so stark, 2 = doppelt, 0 = aus</p>
-<p><em>Standard: 1</em></p>
+<p>Stärke des Nagelns (und des unrunden Laufs) für diesen Motor, 0.4 = Standard, 0.8 = doppelt so stark, 0.2 = halb so stark, 0 = aus</p>
+<p><em>Standard: 0.4</em></p>
 <h5 id="knock_tone-04-2"><code>knock_tone: &lt;0.4 - 2&gt;</code><a class="headerlink" href="#knock_tone-04-2" title="Permanent link">&para;</a></h5>
-<p>Tonhöhe des Nagelns für diesen Motor, damit es zum Klang des Motorsounds passt; kleiner = tiefer und dumpfer (z. B. grosse V8), grösser = heller und härter</p>
-<p><em>Standard: 1</em></p>
+<p>Tonhöhe des Nagelns für diesen Motor, damit es zum Klang des Motorsounds passt; 0.4 = Standard und tiefster Wert (tief und dumpf), grösser = heller und härter</p>
+<p><em>Standard: 0.4</em></p>
 <h3 id="motorsound">MOTORSOUND<a class="headerlink" href="#motorsound" title="Permanent link">&para;</a></h3>
 <table class="kv">
 <tr><td><code>/def/vehicle/truck/xxxx/engine/sound.v3def</code></td><td>(neben der Sound-.sui)</td></tr>
@@ -7180,19 +7180,19 @@ cylinders: 6
 
 
 # ---------------------------------------------------------------------------
-# Staerke des Kaltstart-Nagelns, 0-3 (1 = normal, 0.5 = halb, 0 = aus)
-# Strength of the cold start knock, 0-3 (1 = normal, 0.5 = half, 0 = off)
+# Staerke des Kaltstart-Nagelns, 0-3 (0.4 = Standard, 0.8 = doppelt, 0 = aus)
+# Strength of the cold start knock, 0-3 (0.4 = default, 0.8 = double, 0 = off)
 #
 # Ohne Eintrag gilt der Wert der naechsten Datei.
 # Without entry the value of the next file applies.
 # ---------------------------------------------------------------------------
 
-knock_strength: 1
+knock_strength: 0.4
 
 
 # ---------------------------------------------------------------------------
-# Tonhoehe des Kaltstart-Nagelns, 0.4-2 (1 = normal, kleiner = tiefer/dumpfer)
-# Pitch of the cold start knock, 0.4-2 (1 = normal, lower = deeper/duller)
+# Tonhoehe des Kaltstart-Nagelns, 0.4-2 (0.4 = Standard, groesser = heller/haerter)
+# Pitch of the cold start knock, 0.4-2 (0.4 = default, higher = brighter/harder)
 #
 # Ohne Eintrag gilt der Wert der naechsten Datei.
 # Without entry the value of the next file applies.
@@ -7226,19 +7226,19 @@ cylinders: 6
 
 
 # ---------------------------------------------------------------------------
-# Staerke des Kaltstart-Nagelns, 0-3 (1 = normal, 0.5 = halb, 0 = aus)
-# Strength of the cold start knock, 0-3 (1 = normal, 0.5 = half, 0 = off)
+# Staerke des Kaltstart-Nagelns, 0-3 (0.4 = Standard, 0.8 = doppelt, 0 = aus)
+# Strength of the cold start knock, 0-3 (0.4 = default, 0.8 = double, 0 = off)
 #
 # Ohne Eintrag gilt der Wert der naechsten Datei.
 # Without entry the value of the next file applies.
 # ---------------------------------------------------------------------------
 
-knock_strength: 1
+knock_strength: 0.4
 
 
 # ---------------------------------------------------------------------------
-# Tonhoehe des Kaltstart-Nagelns, 0.4-2 (1 = normal, kleiner = tiefer/dumpfer)
-# Pitch of the cold start knock, 0.4-2 (1 = normal, lower = deeper/duller)
+# Tonhoehe des Kaltstart-Nagelns, 0.4-2 (0.4 = Standard, groesser = heller/haerter)
+# Pitch of the cold start knock, 0.4-2 (0.4 = default, higher = brighter/harder)
 #
 # Ohne Eintrag gilt der Wert der naechsten Datei.
 # Without entry the value of the next file applies.
@@ -7290,23 +7290,23 @@ cylinders: 6
 
 
 # ---------------------------------------------------------------------------
-# Staerke des Kaltstart-Nagelns, 0-3 (1 = normal, 0.5 = halb, 0 = aus)
-# Strength of the cold start knock, 0-3 (1 = normal, 0.5 = half, 0 = off)
+# Staerke des Kaltstart-Nagelns, 0-3 (0.4 = Standard, 0.8 = doppelt, 0 = aus)
+# Strength of the cold start knock, 0-3 (0.4 = default, 0.8 = double, 0 = off)
 #
-# Ohne Eintrag 1. / Without entry 1.
+# Ohne Eintrag 0.4. / Without entry 0.4.
 # ---------------------------------------------------------------------------
 
-knock_strength: 1
+knock_strength: 0.4
 
 
 # ---------------------------------------------------------------------------
-# Tonhoehe des Kaltstart-Nagelns, 0.4-2 (1 = normal, kleiner = tiefer/dumpfer)
-# Pitch of the cold start knock, 0.4-2 (1 = normal, lower = deeper/duller)
+# Tonhoehe des Kaltstart-Nagelns, 0.4-2 (0.4 = Standard, groesser = heller/haerter)
+# Pitch of the cold start knock, 0.4-2 (0.4 = default, higher = brighter/harder)
 #
-# Ohne Eintrag 1. / Without entry 1.
+# Ohne Eintrag 0.4. / Without entry 0.4.
 # ---------------------------------------------------------------------------
 
-knock_tone: 1
+knock_tone: 0.4
 </code></pre></div>
 </details>
 <details class="example">
