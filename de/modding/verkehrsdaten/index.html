@@ -781,6 +781,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/ki-verkehr/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    KI-Verkehr
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/fahrzeug/" class="md-nav__link">
         
   
@@ -1100,10 +1128,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-wo-die-dateien-liegen" class="md-nav__link">
+  <a href="#wo-die-dateien-liegen" class="md-nav__link">
     <span class="md-ellipsis">
 
-        1. Wo die Dateien liegen
+        Wo die Dateien liegen
 
     </span>
   </a>
@@ -1111,10 +1139,10 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#2-so-wird-gerechnet" class="md-nav__link">
+  <a href="#format" class="md-nav__link">
     <span class="md-ellipsis">
 
-        2. So wird gerechnet
+        Format
 
     </span>
   </a>
@@ -1122,10 +1150,10 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#3-traffic_hour-stundenkurven" class="md-nav__link">
+  <a href="#so-wird-gerechnet" class="md-nav__link">
     <span class="md-ellipsis">
 
-        3. traffic_hour – Stundenkurven
+        So wird gerechnet
 
     </span>
   </a>
@@ -1133,10 +1161,46 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#4-traffic_day-wochentage" class="md-nav__link">
+  <a href="#schlussel" class="md-nav__link">
     <span class="md-ellipsis">
 
-        4. traffic_day – Wochentage
+        Schlüssel
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Schlüssel">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#globale-datei" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        GLOBALE DATEI
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="GLOBALE DATEI">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#traffic_hour" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        traffic_hour – Stundenkurven
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="traffic_hour – Stundenkurven">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#hour-car" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        car: &lt;24 Zahlen&gt;
 
     </span>
   </a>
@@ -1144,10 +1208,10 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#5-traffic_rule-regeln" class="md-nav__link">
+  <a href="#hour-car_motorway" class="md-nav__link">
     <span class="md-ellipsis">
 
-        5. traffic_rule – Regeln
+        car_motorway: &lt;24 Zahlen&gt;
 
     </span>
   </a>
@@ -1155,10 +1219,10 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#6-parking-parkplatze" class="md-nav__link">
+  <a href="#hour-car_friday" class="md-nav__link">
     <span class="md-ellipsis">
 
-        6. parking – Parkplätze
+        car_friday: &lt;24 Zahlen&gt;
 
     </span>
   </a>
@@ -1166,13 +1230,328 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#7-block-traffic-in-der-lander-v3def" class="md-nav__link">
+  <a href="#hour-car_weekend" class="md-nav__link">
     <span class="md-ellipsis">
 
-        7. Block traffic in der Länder-v3def
+        car_weekend: &lt;24 Zahlen&gt;
 
     </span>
   </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#hour-truck" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck: &lt;24 Zahlen&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#hour-bus" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        bus: &lt;24 Zahlen&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#traffic_day" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        traffic_day – Wochentage
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="traffic_day – Wochentage">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#day-car" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        car: &lt;7 Zahlen&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#day-truck" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck: &lt;7 Zahlen&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#day-truck_ban" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_ban: &lt;Zahl&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#traffic_rule" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        traffic_rule – Regeln
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="traffic_rule – Regeln">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#rule" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        rule[]: &lt;Regel&gt; car | van | truck | bus city | rural | motorway &lt;Mix&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#parking" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        parking – Parkplätze
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="parking – Parkplätze">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#park-truck" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck: &lt;24 Zahlen 0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#park-truck_friday" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_friday: &lt;24 Zahlen 0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#park-truck_ban" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_ban: &lt;0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#park-car_city" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        car_city: &lt;24 Zahlen 0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#park-car_city_weekend" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        car_city_weekend: &lt;24 Zahlen 0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai – Fahrverhalten (optional)
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="ai – Fahrverhalten (optional)">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#ai_spacing_time" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_spacing_time: &lt;von&gt; &lt;bis&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai_stop_distance" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_stop_distance: &lt;von&gt; &lt;bis&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai_change_lane_time" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_change_lane_time: &lt;Sekunden&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai_speed_coef_wetness" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_speed_coef_wetness: &lt;von&gt; &lt;bis&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai-weitere" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_&lt;name&gt;: &lt;Zahl&gt; | &lt;von&gt; &lt;bis&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#lander-v3def" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        LÄNDER-V3DEF
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="LÄNDER-V3DEF">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#block-traffic" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Block traffic
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Block traffic">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#density" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        density: &lt;Zahl&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#truck_factor" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_factor: &lt;Zahl&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+      </ul>
+    </nav>
 
 </li>
 
@@ -1230,10 +1609,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-wo-die-dateien-liegen" class="md-nav__link">
+  <a href="#wo-die-dateien-liegen" class="md-nav__link">
     <span class="md-ellipsis">
 
-        1. Wo die Dateien liegen
+        Wo die Dateien liegen
 
     </span>
   </a>
@@ -1241,10 +1620,10 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#2-so-wird-gerechnet" class="md-nav__link">
+  <a href="#format" class="md-nav__link">
     <span class="md-ellipsis">
 
-        2. So wird gerechnet
+        Format
 
     </span>
   </a>
@@ -1252,10 +1631,10 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#3-traffic_hour-stundenkurven" class="md-nav__link">
+  <a href="#so-wird-gerechnet" class="md-nav__link">
     <span class="md-ellipsis">
 
-        3. traffic_hour – Stundenkurven
+        So wird gerechnet
 
     </span>
   </a>
@@ -1263,10 +1642,46 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#4-traffic_day-wochentage" class="md-nav__link">
+  <a href="#schlussel" class="md-nav__link">
     <span class="md-ellipsis">
 
-        4. traffic_day – Wochentage
+        Schlüssel
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Schlüssel">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#globale-datei" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        GLOBALE DATEI
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="GLOBALE DATEI">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#traffic_hour" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        traffic_hour – Stundenkurven
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="traffic_hour – Stundenkurven">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#hour-car" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        car: &lt;24 Zahlen&gt;
 
     </span>
   </a>
@@ -1274,10 +1689,10 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#5-traffic_rule-regeln" class="md-nav__link">
+  <a href="#hour-car_motorway" class="md-nav__link">
     <span class="md-ellipsis">
 
-        5. traffic_rule – Regeln
+        car_motorway: &lt;24 Zahlen&gt;
 
     </span>
   </a>
@@ -1285,10 +1700,10 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#6-parking-parkplatze" class="md-nav__link">
+  <a href="#hour-car_friday" class="md-nav__link">
     <span class="md-ellipsis">
 
-        6. parking – Parkplätze
+        car_friday: &lt;24 Zahlen&gt;
 
     </span>
   </a>
@@ -1296,13 +1711,328 @@
 </li>
 
         <li class="md-nav__item">
-  <a href="#7-block-traffic-in-der-lander-v3def" class="md-nav__link">
+  <a href="#hour-car_weekend" class="md-nav__link">
     <span class="md-ellipsis">
 
-        7. Block traffic in der Länder-v3def
+        car_weekend: &lt;24 Zahlen&gt;
 
     </span>
   </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#hour-truck" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck: &lt;24 Zahlen&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#hour-bus" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        bus: &lt;24 Zahlen&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#traffic_day" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        traffic_day – Wochentage
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="traffic_day – Wochentage">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#day-car" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        car: &lt;7 Zahlen&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#day-truck" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck: &lt;7 Zahlen&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#day-truck_ban" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_ban: &lt;Zahl&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#traffic_rule" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        traffic_rule – Regeln
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="traffic_rule – Regeln">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#rule" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        rule[]: &lt;Regel&gt; car | van | truck | bus city | rural | motorway &lt;Mix&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#parking" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        parking – Parkplätze
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="parking – Parkplätze">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#park-truck" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck: &lt;24 Zahlen 0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#park-truck_friday" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_friday: &lt;24 Zahlen 0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#park-truck_ban" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_ban: &lt;0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#park-car_city" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        car_city: &lt;24 Zahlen 0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#park-car_city_weekend" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        car_city_weekend: &lt;24 Zahlen 0 - 1&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai – Fahrverhalten (optional)
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="ai – Fahrverhalten (optional)">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#ai_spacing_time" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_spacing_time: &lt;von&gt; &lt;bis&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai_stop_distance" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_stop_distance: &lt;von&gt; &lt;bis&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai_change_lane_time" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_change_lane_time: &lt;Sekunden&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai_speed_coef_wetness" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_speed_coef_wetness: &lt;von&gt; &lt;bis&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#ai-weitere" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        ai_&lt;name&gt;: &lt;Zahl&gt; | &lt;von&gt; &lt;bis&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#lander-v3def" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        LÄNDER-V3DEF
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="LÄNDER-V3DEF">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#block-traffic" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Block traffic
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Block traffic">
+      <ul class="md-nav__list">
+
+        <li class="md-nav__item">
+  <a href="#density" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        density: &lt;Zahl&gt;
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#truck_factor" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_factor: &lt;Zahl&gt;
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+      </ul>
+    </nav>
 
 </li>
 
@@ -1331,13 +2061,29 @@
               <article class="md-content__inner md-typeset">
 <h1 id="ki-verkehr">KI-Verkehr<a class="headerlink" href="#ki-verkehr" title="Permanent link">&para;</a></h1>
 <p>Wie viel KI-Verkehr wann unterwegs ist und wie voll die Parkplätze sind, steht in einer globalen .v3def und je Land in der Länder-v3def. Fleet &amp; Road Realism bringt die globale Datei mit; Karten- und Verkehrs-Mods können sie ersetzen und ihren Ländern eigene Werte geben. Die Gesamtmenge stellt der Spieler mit der Einstellung <em>Verkehrsstärke</em> ein. Die Beispiele im Ordner def/ dieses Pakets zeigen das Format.</p>
-<h2 id="1-wo-die-dateien-liegen">1. Wo die Dateien liegen<a class="headerlink" href="#1-wo-die-dateien-liegen" title="Permanent link">&para;</a></h2>
-<table class="kv">
-<tr><td>Global:</td><td>/def/traffic_data.v3def — wird jedes Mal mitgelesen, wenn das Spiel /def/traffic_data.sii lädt</td></tr>
-<tr><td>Land:</td><td>/def/country/&lt;land&gt;.v3def, Block <code>traffic</code> (&lt;land&gt; = Token des Landes, z. B. germany)</td></tr>
-</table>
-<p>Die globale Datei gibt es nur einmal: Eine Mod, die sie mitbringt, ersetzt die von Fleet &amp; Road Realism ganz und muss alle Blöcke enthalten. Fehlt die Datei, läuft der Verkehr wie im Spiel. Fehlt ein Eintrag oder hat er die falsche Anzahl Zahlen, steht das als Fehler im Log und die ganze Datei wird nicht verwendet.</p>
-<h2 id="2-so-wird-gerechnet">2. So wird gerechnet<a class="headerlink" href="#2-so-wird-gerechnet" title="Permanent link">&para;</a></h2>
+<h2 id="wo-die-dateien-liegen">Wo die Dateien liegen<a class="headerlink" href="#wo-die-dateien-liegen" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>Global         /def/traffic_data.v3def
+               wird jedes Mal mitgelesen, wenn das Spiel /def/traffic_data.sii lädt
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>Land           /def/country/&lt;land&gt;.v3def   (Block traffic)
+               &lt;land&gt; = Token des Landes, z. B. germany
+</code></pre></div>
+<p>Die globale Datei gibt es nur einmal: Eine Mod, die sie mitbringt, ersetzt die von Fleet &amp; Road Realism ganz und muss alle Blöcke enthalten (nur der Block <code>ai</code> ist optional). Fehlt die Datei, läuft der Verkehr wie im Spiel. Fehlt ein Pflichteintrag oder hat er die falsche Anzahl Zahlen, steht das als Fehler im Log und die ganze Datei wird nicht verwendet.</p>
+<p>Die Beispiele im Ordner def/ dieses Pakets zeigen das Format.</p>
+<h2 id="format">Format<a class="headerlink" href="#format" title="Permanent link">&para;</a></h2>
+<p>block :<br>{<br>schlüssel: zahl zahl ...<br>}</p>
+<ul>
+<li>ein Eintrag je Zeile, die Zahlen durch Leerzeichen getrennt</li>
+<li>Zeilen mit # am Anfang sind Kommentare</li>
+<li>Dezimalpunkt (0.75)</li>
+<li>traffic_hour und parking: 24 Zahlen, für 0 bis 23 Uhr</li>
+<li>traffic_day: 7 Zahlen, Montag bis Sonntag</li>
+<li>truck_ban: eine Zahl</li>
+<li>parking: Werte von 0 bis 1</li>
+<li>traffic_rule: rule[]: &lt;Regel&gt; &lt;Fahrzeug&gt; &lt;Straße&gt; &lt;Mix&gt;</li>
+<li>ai: eine Zahl oder zwei (Spanne von – bis)</li>
+</ul>
+<h2 id="so-wird-gerechnet">So wird gerechnet<a class="headerlink" href="#so-wird-gerechnet" title="Permanent link">&para;</a></h2>
 <p>Jede Spawn-Regel des Spiels (traffic_rule_data in /def/traffic_data.sii, z. B. <code>s_car_h</code>) bekommt in <code>traffic_rule</code> eine Fahrzeugart, eine Straßenklasse und einen Mix-Faktor. Für jede Regel rechnet Fleet &amp; Road Realism laufend:</p>
 <div class="highlight"><pre><span></span><code>Wert = Spitzenwert der Regel im Spiel x Zeitfaktor x Mix
        x density des Landes (x truck_factor bei Lkw)
@@ -1347,50 +2093,97 @@
 <tr><td>Zeitfaktor</td><td>Stundenkurve × Wochentag, so umgerechnet, dass der höchste Wert der ganzen Woche 1.0 ist. Es zählen also nur die Verhältnisse, nicht die absoluten Zahlen.</td></tr>
 </table>
 <p>Ein Fahrzeug je Regel bleibt immer erlaubt, damit eine Regel nachts nicht ganz verschwindet. Regeln, die nicht in <code>traffic_rule</code> stehen (z. B. aus anderen Mods), bleiben wie im Spiel. Die Gesamtmenge regelt die Einstellung <a href="../../spieler/einstellungen/#opt-55"><em>Verkehrsstärke</em></a> (Standard 3.0).</p>
-<h2 id="3-traffic_hour-stundenkurven">3. traffic_hour – Stundenkurven<a class="headerlink" href="#3-traffic_hour-stundenkurven" title="Permanent link">&para;</a></h2>
-<p>24 Zahlen je Zeile, für 0 bis 23 Uhr. Ein Wert gilt für die Mitte der Stunde, dazwischen wird gleitend übergeblendet.</p>
-<table class="kv">
-<tr><td><code>car</code></td><td>Pkw Montag – Donnerstag in der Stadt und auf Landstraßen</td></tr>
-<tr><td><code>car_motorway</code></td><td>Pkw Montag – Donnerstag auf der Autobahn</td></tr>
-<tr><td><code>car_friday</code></td><td>Pkw freitags, alle Straßen</td></tr>
-<tr><td><code>car_weekend</code></td><td>Pkw samstags und sonntags, alle Straßen</td></tr>
-<tr><td><code>truck</code></td><td>Lkw und Transporter, alle Tage</td></tr>
-<tr><td><code>bus</code></td><td>Busse, alle Tage</td></tr>
-</table>
-<h2 id="4-traffic_day-wochentage">4. traffic_day – Wochentage<a class="headerlink" href="#4-traffic_day-wochentage" title="Permanent link">&para;</a></h2>
-<p>7 Zahlen von Montag bis Sonntag, mit denen die Stundenkurve malgenommen wird.</p>
-<table class="kv">
-<tr><td><code>car</code></td><td>Pkw und Busse</td></tr>
-<tr><td><code>truck</code></td><td>Lkw und Transporter</td></tr>
-<tr><td><code>truck_ban</code></td><td>eine Zahl: ersetzt den Wochentag bei Lkw, solange im Land ein allgemeines Lkw-Fahrverbot (<code>driving_ban</code>, siehe <a href="../fahrverbote/">Lkw-Fahrverbote</a>) gilt. Transporter sind davon nicht betroffen.</td></tr>
-</table>
-<h2 id="5-traffic_rule-regeln">5. traffic_rule – Regeln<a class="headerlink" href="#5-traffic_rule-regeln" title="Permanent link">&para;</a></h2>
-<p>Eine Zeile je Spawn-Regel des Spiels:</p>
-<div class="highlight"><pre><span></span><code>rule[]: &lt;Regel&gt; &lt;Fahrzeug&gt; &lt;Strasse&gt; &lt;Mix&gt;
+<h2 id="schlussel">Schlüssel<a class="headerlink" href="#schlussel" title="Permanent link">&para;</a></h2>
+<p>Jeder Eintrag zeigt die Zeile so, wie sie in die v3def kommt (&lt;...&gt; = eigener Wert, | = eins davon). Alles darunter ist Beschreibung.</p>
+<h3 id="globale-datei">GLOBALE DATEI<a class="headerlink" href="#globale-datei" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>/def/traffic_data.v3def
 </code></pre></div>
+<h4 id="traffic_hour">traffic_hour – Stundenkurven<a class="headerlink" href="#traffic_hour" title="Permanent link">&para;</a></h4>
+<p>Ein Wert gilt für die Mitte der Stunde, dazwischen wird gleitend übergeblendet.</p>
+<h5 id="hour-car"><code>car: &lt;24 Zahlen&gt;</code><a class="headerlink" href="#hour-car" title="Permanent link">&para;</a></h5>
+<p>Pkw Montag – Donnerstag in der Stadt und auf Landstraßen</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="hour-car_motorway"><code>car_motorway: &lt;24 Zahlen&gt;</code><a class="headerlink" href="#hour-car_motorway" title="Permanent link">&para;</a></h5>
+<p>Pkw Montag – Donnerstag auf der Autobahn</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="hour-car_friday"><code>car_friday: &lt;24 Zahlen&gt;</code><a class="headerlink" href="#hour-car_friday" title="Permanent link">&para;</a></h5>
+<p>Pkw freitags, alle Straßen</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="hour-car_weekend"><code>car_weekend: &lt;24 Zahlen&gt;</code><a class="headerlink" href="#hour-car_weekend" title="Permanent link">&para;</a></h5>
+<p>Pkw samstags und sonntags, alle Straßen</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="hour-truck"><code>truck: &lt;24 Zahlen&gt;</code><a class="headerlink" href="#hour-truck" title="Permanent link">&para;</a></h5>
+<p>Lkw und Transporter, alle Tage</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="hour-bus"><code>bus: &lt;24 Zahlen&gt;</code><a class="headerlink" href="#hour-bus" title="Permanent link">&para;</a></h5>
+<p>Busse, alle Tage</p>
+<p><em>Pflichteintrag</em></p>
+<h4 id="traffic_day">traffic_day – Wochentage<a class="headerlink" href="#traffic_day" title="Permanent link">&para;</a></h4>
+<p>Zahlen, mit denen die Stundenkurve malgenommen wird.</p>
+<h5 id="day-car"><code>car: &lt;7 Zahlen&gt;</code><a class="headerlink" href="#day-car" title="Permanent link">&para;</a></h5>
+<p>Pkw und Busse, Montag bis Sonntag</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="day-truck"><code>truck: &lt;7 Zahlen&gt;</code><a class="headerlink" href="#day-truck" title="Permanent link">&para;</a></h5>
+<p>Lkw und Transporter, Montag bis Sonntag</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="day-truck_ban"><code>truck_ban: &lt;Zahl&gt;</code><a class="headerlink" href="#day-truck_ban" title="Permanent link">&para;</a></h5>
+<p>ersetzt den Wochentag bei Lkw, solange im Land ein allgemeines Lkw-Fahrverbot (<code>driving_ban</code>, siehe <a href="../fahrverbote/">Lkw-Fahrverbote</a>) gilt. Transporter sind davon nicht betroffen.</p>
+<p><em>Pflichteintrag</em></p>
+<h4 id="traffic_rule">traffic_rule – Regeln<a class="headerlink" href="#traffic_rule" title="Permanent link">&para;</a></h4>
+<h5 id="rule"><code>rule[]: &lt;Regel&gt; car | van | truck | bus city | rural | motorway &lt;Mix&gt;</code><a class="headerlink" href="#rule" title="Permanent link">&para;</a></h5>
+<p>Eine Zeile je Spawn-Regel des Spiels:</p>
 <table class="kv">
 <tr><td>Regel</td><td>Name der Regel aus /def/traffic_data.sii (z. B. s_car_h)</td></tr>
-<tr><td>Fahrzeug</td><td><code>car</code>, <code>van</code>, <code>truck</code> oder <code>bus</code> – bestimmt Stundenkurve und Wochentag</td></tr>
-<tr><td>Straße</td><td><code>city</code>, <code>rural</code> oder <code>motorway</code> – bei Pkw Montag – Donnerstag die Wahl zwischen car und car_motorway</td></tr>
+<tr><td>Fahrzeug</td><td>bestimmt Stundenkurve und Wochentag</td></tr>
+<tr><td>Straße</td><td>bei Pkw Montag – Donnerstag die Wahl zwischen car und car_motorway</td></tr>
 <tr><td>Mix</td><td>Anteil der Regel: 1.0 = Spitzenwert wie im Spiel, 0.5 = halb so viele, 2.0 = doppelt so viele</td></tr>
 </table>
-<p>Eine Zeile mit falschem Format steht als Fehler im Log; nur diese Regel bleibt dann wie im Spiel.</p>
-<h2 id="6-parking-parkplatze">6. parking – Parkplätze<a class="headerlink" href="#6-parking-parkplatze" title="Permanent link">&para;</a></h2>
-<p>Werte von 0 bis 1: wie wahrscheinlich ein Parkplatz belegt ist, wenn er geladen wird. 24 Zahlen je Zeile für 0 bis 23 Uhr.</p>
-<table class="kv">
-<tr><td><code>truck</code></td><td>Lkw-Parkplätze überall, außer freitags</td></tr>
-<tr><td><code>truck_friday</code></td><td>Lkw-Parkplätze freitags</td></tr>
-<tr><td><code>truck_ban</code></td><td>eine Zahl: gilt statt der Kurve, solange im Land ein allgemeines Lkw-Fahrverbot gilt oder in den nächsten 6 Stunden beginnt</td></tr>
-<tr><td><code>car_city</code></td><td>Pkw-Parkplätze in Städten, Montag – Freitag</td></tr>
-<tr><td><code>car_city_weekend</code></td><td>Pkw-Parkplätze in Städten, Samstag und Sonntag</td></tr>
-</table>
-<p>Pkw-Parkplätze außerhalb von Städten behalten die Werte der Karte. Lkw-Parkplätze erkennt Fleet &amp; Road Realism am Parkplatz-Typ im Prefab (Lkw bzw. Lkw mit Auflieger) und an den erlaubten Fahrzeugen. Ob ein Parkplatz in einer Stadt liegt, entscheidet das Stadtgebiet des Spiels.</p>
-<h2 id="7-block-traffic-in-der-lander-v3def">7. Block traffic in der Länder-v3def<a class="headerlink" href="#7-block-traffic-in-der-lander-v3def" title="Permanent link">&para;</a></h2>
-<table class="kv">
-<tr><td><code>density: 1.2</code></td><td>Verkehrsdichte des Landes, für alle Regeln (Standard 1.0). Ersetzt den Länderfaktor des Spiels.</td></tr>
-<tr><td><code>truck_factor: 1.3</code></td><td>zusätzlicher Faktor nur für Lkw-Regeln (Standard 1.0)</td></tr>
-</table>
-<p>Fehlt der Block oder ein Eintrag, gilt 1.0. Steht in der Länder-v3def schon etwas (z. B. driver_wage oder Fahrverbote), kommt der Block einfach darunter.</p>
+<p><em>Regel ohne Zeile: wie im Spiel. Eine Zeile mit falschem Format steht als Fehler im Log; nur diese Regel bleibt dann wie im Spiel.</em></p>
+<h4 id="parking">parking – Parkplätze<a class="headerlink" href="#parking" title="Permanent link">&para;</a></h4>
+<p>Wie wahrscheinlich ein Parkplatz belegt ist, wenn er geladen wird. Pkw-Parkplätze außerhalb von Städten behalten die Werte der Karte. Lkw-Parkplätze erkennt Fleet &amp; Road Realism am Parkplatz-Typ im Prefab (Lkw bzw. Lkw mit Auflieger) und an den erlaubten Fahrzeugen. Ob ein Parkplatz in einer Stadt liegt, entscheidet das Stadtgebiet des Spiels.</p>
+<h5 id="park-truck"><code>truck: &lt;24 Zahlen 0 - 1&gt;</code><a class="headerlink" href="#park-truck" title="Permanent link">&para;</a></h5>
+<p>Lkw-Parkplätze überall, außer freitags</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="park-truck_friday"><code>truck_friday: &lt;24 Zahlen 0 - 1&gt;</code><a class="headerlink" href="#park-truck_friday" title="Permanent link">&para;</a></h5>
+<p>Lkw-Parkplätze freitags</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="park-truck_ban"><code>truck_ban: &lt;0 - 1&gt;</code><a class="headerlink" href="#park-truck_ban" title="Permanent link">&para;</a></h5>
+<p>gilt statt der Kurve, solange im Land ein allgemeines Lkw-Fahrverbot gilt oder in den nächsten 6 Stunden beginnt</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="park-car_city"><code>car_city: &lt;24 Zahlen 0 - 1&gt;</code><a class="headerlink" href="#park-car_city" title="Permanent link">&para;</a></h5>
+<p>Pkw-Parkplätze in Städten, Montag – Freitag</p>
+<p><em>Pflichteintrag</em></p>
+<h5 id="park-car_city_weekend"><code>car_city_weekend: &lt;24 Zahlen 0 - 1&gt;</code><a class="headerlink" href="#park-car_city_weekend" title="Permanent link">&para;</a></h5>
+<p>Pkw-Parkplätze in Städten, Samstag und Sonntag</p>
+<p><em>Pflichteintrag</em></p>
+<h4 id="ai">ai – Fahrverhalten (optional)<a class="headerlink" href="#ai" title="Permanent link">&para;</a></h4>
+<p>Überschreibt KI-Werte aus /def/traffic_data.sii des Spiels (traffic_data). Name wie im Spiel, dahinter eine Zahl oder zwei. Zwei Zahlen sind eine Spanne von – bis: jede KI bekommt einen Wert dazwischen. Ein unbekannter Name oder die falsche Anzahl Zahlen steht als Fehler im Log; nur dieser Eintrag wird dann nicht verwendet. Fehlt der Block, gelten die Werte des Spiels.</p>
+<h5 id="ai_spacing_time"><code>ai_spacing_time: &lt;von&gt; &lt;bis&gt;</code><a class="headerlink" href="#ai_spacing_time" title="Permanent link">&para;</a></h5>
+<p>Wunschabstand zum Vordermann in Sekunden. Bestimmt auch, wie viel Platz eine KI beim Spurwechsel nach hinten braucht (vorsichtige den ganzen, Rüpel die Hälfte) und ab wann sie einem Einscherenden Lichthupe gibt.</p>
+<p><em>Spiel: 0.6 2 – Fleet &amp; Road Realism: 1.0 2.5</em></p>
+<h5 id="ai_stop_distance"><code>ai_stop_distance: &lt;von&gt; &lt;bis&gt;</code><a class="headerlink" href="#ai_stop_distance" title="Permanent link">&para;</a></h5>
+<p>Abstand beim Anhalten in Metern</p>
+<p><em>Spiel: 0.4 1.3 – Fleet &amp; Road Realism: 1.5 3.0</em></p>
+<h5 id="ai_change_lane_time"><code>ai_change_lane_time: &lt;Sekunden&gt;</code><a class="headerlink" href="#ai_change_lane_time" title="Permanent link">&para;</a></h5>
+<p>Dauer eines Spurwechsels</p>
+<p><em>Spiel: 2.5 – Fleet &amp; Road Realism: 4.0</em></p>
+<h5 id="ai_speed_coef_wetness"><code>ai_speed_coef_wetness: &lt;von&gt; &lt;bis&gt;</code><a class="headerlink" href="#ai_speed_coef_wetness" title="Permanent link">&para;</a></h5>
+<p>Tempo bei Nässe, Anteil vom normalen Tempo</p>
+<p><em>Spiel: 0.93 0.98 – Fleet &amp; Road Realism: 0.85 0.95</em></p>
+<h5 id="ai-weitere"><code>ai_&lt;name&gt;: &lt;Zahl&gt; | &lt;von&gt; &lt;bis&gt;</code><a class="headerlink" href="#ai-weitere" title="Permanent link">&para;</a></h5>
+<p>jeder weitere ai_-Wert, den das Spiel benutzt. Welche das sind und welche Werte das Spiel hat, steht beim Laden im Log (Zeile „KI-Werte des Spiels“).</p>
+<p><em>Standard: Wert des Spiels</em></p>
+<h3 id="lander-v3def">LÄNDER-V3DEF<a class="headerlink" href="#lander-v3def" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>/def/country/&lt;land&gt;.v3def
+</code></pre></div>
+<h4 id="block-traffic">Block traffic<a class="headerlink" href="#block-traffic" title="Permanent link">&para;</a></h4>
+<p>Steht in der Länder-v3def schon etwas (z. B. driver_wage oder Fahrverbote), kommt der Block einfach darunter.</p>
+<h5 id="density"><code>density: &lt;Zahl&gt;</code><a class="headerlink" href="#density" title="Permanent link">&para;</a></h5>
+<p>Verkehrsdichte des Landes, für alle Regeln. Ersetzt den Länderfaktor des Spiels.</p>
+<p><em>Standard: 1.0</em></p>
+<h5 id="truck_factor"><code>truck_factor: &lt;Zahl&gt;</code><a class="headerlink" href="#truck_factor" title="Permanent link">&para;</a></h5>
+<p>zusätzlicher Faktor nur für Lkw-Regeln</p>
+<p><em>Standard: 1.0</em></p>
 <h2 id="beispieldateien">Beispieldateien<a class="headerlink" href="#beispieldateien" title="Permanent link">&para;</a></h2>
 <p>Alle Beispiele zum Herunterladen: <a href="../../downloads/resources_traffic_data.zip">resources_traffic_data.zip</a></p>
 <details class="example">
@@ -1465,6 +2258,14 @@ truck_friday: 1.0 1.0 1.0 1.0 1.0 0.8 0.6 0.5 0.45 0.45 0.45 0.45 0.55 0.7 0.85 
 truck_ban: 1.0
 car_city: 0.95 0.95 0.95 0.95 0.95 0.95 0.9 0.75 0.6 0.55 0.55 0.55 0.55 0.55 0.55 0.55 0.6 0.7 0.8 0.88 0.93 0.93 0.93 0.93
 car_city_weekend: 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.8 0.8 0.8 0.7 0.7 0.7 0.7 0.7 0.7 0.9 0.9 0.9 0.9 0.9 0.9
+}
+
+ai :
+{
+ai_spacing_time: 1.0 2.5
+ai_stop_distance: 1.5 3.0
+ai_change_lane_time: 4.0
+ai_speed_coef_wetness: 0.85 0.95
 }
 </code></pre></div>
 </details>
