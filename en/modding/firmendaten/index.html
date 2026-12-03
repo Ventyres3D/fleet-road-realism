@@ -1571,6 +1571,13 @@ lowbed
 semi_trailerjob_drop: true       pure drop yard (e.g. unaccompanied trailers
                                  for ferry or rail): every trailer is only
                                  parked, the job ends there
+swapbody_job_drop: true          Freight Market jobs with a company swap
+                                 body: the body is only set down anywhere on
+                                 the company yard, which completes the job -
+                                 no unloading, no return trip
+swapbody_job_drop: false         company swap bodies always get a return
+                                 trip, even with semi_trailerjob_drop: true;
+                                 without entry they are handled like trailers
 trailer_hub: true                transshipment point (rail or ferry
                                  terminal): as SENDER it takes back loaded
                                  trailers, the return cargo does not have to

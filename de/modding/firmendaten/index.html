@@ -1572,6 +1572,14 @@ semi_trailerjob_drop: true       reiner Abstellplatz (z. B. unbegleitete
                                  Auflieger für Fähre oder Bahn): jeder
                                  Auflieger wird nur abgestellt, der Auftrag
                                  endet dort
+swapbody_job_drop: true          Frachtaufträge mit Auftragsbrücke (Wechsel-
+                                 brücke der Firma): die Brücke wird irgendwo
+                                 auf dem Firmengelände nur abgestellt, damit
+                                 ist der Auftrag fertig - kein Abladen, keine
+                                 Rückfahrt
+swapbody_job_drop: false         Auftragsbrücken immer mit Rückfahrt, auch
+                                 bei semi_trailerjob_drop: true; ohne Eintrag
+                                 gilt für sie dasselbe wie für Auflieger
 trailer_hub: true                Umschlagplatz (Bahn- oder Fährterminal):
                                  nimmt als ABSENDER beladene Auflieger
                                  zurück, die Rückfracht muss nicht in
