@@ -1516,6 +1516,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#truck_plate-x-y-z" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_plate: (x, y, z)
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#type-semitrailer-dolly-drawbar-centeraxle-swapbody" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2006,34 +2017,6 @@
     <span class="md-ellipsis">
 
         swp_stop_angle: &lt;degrees&gt;
-
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#trailer-chassis-kennzeichen" class="md-nav__link">
-    <span class="md-ellipsis">
-
-        TRUCK LICENSE PLATE
-
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="TRUCK LICENSE PLATE">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#truck_plate-x-y-z" class="md-nav__link">
-    <span class="md-ellipsis">
-
-        truck_plate: (x, y, z)
 
     </span>
   </a>
@@ -3709,6 +3692,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#truck_plate-x-y-z" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_plate: (x, y, z)
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#type-semitrailer-dolly-drawbar-centeraxle-swapbody" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4199,34 +4193,6 @@
     <span class="md-ellipsis">
 
         swp_stop_angle: &lt;degrees&gt;
-
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#trailer-chassis-kennzeichen" class="md-nav__link">
-    <span class="md-ellipsis">
-
-        TRUCK LICENSE PLATE
-
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="TRUCK LICENSE PLATE">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#truck_plate-x-y-z" class="md-nav__link">
-    <span class="md-ellipsis">
-
-        truck_plate: (x, y, z)
 
     </span>
   </a>
@@ -5492,6 +5458,18 @@ capsule | cylinder : x;y;z : rotX;rotY;rotZ : scaleX;scaleZ
 company trailer: /def/vehicle/trailer/xxxx/chassis_xxxx.v3def
 </code></pre></div>
 <h4 id="trailer-chassis-allgemein">GENERAL<a class="headerlink" href="#trailer-chassis-allgemein" title="Permanent link">&para;</a></h4>
+<h5 id="truck_plate-x-y-z"><code>truck_plate: (x, y, z)</code><a class="headerlink" href="#truck_plate-x-y-z" title="Permanent link">&para;</a></h5>
+<p>license plate of the towing truck on Spanish trailers (red R plate or green temporary plate P), in the truck's own country design: centre of the truck plate in the chassis model in metres, exactly as ZModeler shows the coordinates (absolute position, not an offset from the plate locator). The plate is 480 x 100 mm and faces the same way as the trailer's own plate (to the rear).</p>
+<ul>
+<li>coupled: the plate of the truck in front</li>
+<li>uncoupled (parked, service, configurator): the plate of the truck the trailer is assigned to in the garage, otherwise the plate of the truck it was last coupled to (kept in the save)</li>
+<li>never coupled: no truck plate</li>
+<li>applies to own trailers, company (job) trailers and AI traffic trailers; a Spanish AI truck then gives its trailer an R plate of its own</li>
+<li>drawn wherever the game draws the trailer's own plate (driving, service, configurator)</li>
+</ul>
+<div class="highlight"><pre><span></span><code>truck_plate: (-0.131005, 0.544637, 5.277499)
+</code></pre></div>
+<p><em>Default: no truck plate</em></p>
 <h5 id="type-semitrailer-dolly-drawbar-centeraxle-swapbody"><code>type: semitrailer | dolly | drawbar | centeraxle | swapbody</code><a class="headerlink" href="#type-semitrailer-dolly-drawbar-centeraxle-swapbody" title="Permanent link">&para;</a></h5>
 <p>kind of this part, as it is in reality</p>
 <ul>
@@ -5863,20 +5841,6 @@ swp_stop_angle: 90
 <h5 id="swp_stop_angle-degrees"><code>swp_stop_angle: &lt;degrees&gt;</code><a class="headerlink" href="#swp_stop_angle-degrees" title="Permanent link">&para;</a></h5>
 <p>folding angle to the rear and down, above 0 up to 180</p>
 <p><em>Default: 90</em></p>
-<h4 id="trailer-chassis-kennzeichen">TRUCK LICENSE PLATE<a class="headerlink" href="#trailer-chassis-kennzeichen" title="Permanent link">&para;</a></h4>
-<p>Spanish trailers (red R plate or green temporary plate P) carry the license plate of the towing truck next to their own plate, in the truck's own country design. The position is set in the chassis v3def of the trailer; without an entry no truck plate is drawn.</p>
-<ul>
-<li>coupled: the plate of the truck in front</li>
-<li>uncoupled (parked, service, configurator): the plate of the truck the trailer is assigned to in the garage, otherwise the plate of the truck it was last coupled to (kept in the save)</li>
-<li>never coupled: no truck plate</li>
-<li>applies to own trailers, company (job) trailers and AI traffic trailers; a Spanish AI truck then gives its trailer an R plate of its own</li>
-<li>drawn wherever the game draws the trailer's own plate (driving, service, configurator)</li>
-</ul>
-<h5 id="truck_plate-x-y-z"><code>truck_plate: (x, y, z)</code><a class="headerlink" href="#truck_plate-x-y-z" title="Permanent link">&para;</a></h5>
-<p>centre of the truck plate in the chassis model in metres, exactly as ZModeler shows the coordinates (absolute position, not an offset from the plate locator). The plate is 480 x 100 mm and faces the same way as the trailer's own plate (to the rear).</p>
-<div class="highlight"><pre><span></span><code>truck_plate: (-0.131005, 0.544637, 5.277499)
-</code></pre></div>
-<p><em>Default: no truck plate</em></p>
 <h3 id="all-chassis-truck-and-trailer">ALL CHASSIS (truck and trailer)<a class="headerlink" href="#all-chassis-truck-and-trailer" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/vehicle/truck/xxxx/chassis/xxxx.v3def
 /def/vehicle/trailer_owned/xxxx/chassis/xxxx.v3def
