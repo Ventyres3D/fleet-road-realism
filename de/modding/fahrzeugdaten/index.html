@@ -2429,6 +2429,45 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#zubehoer-heckstossstange-lkw-schild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LKW-SCHILD
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LKW-SCHILD">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#truck_plate-x-y-z_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        truck_plate: (x, y, z)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#truck_plate_bone-knochen-id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        truck_plate_bone: &lt;Knochen-ID&gt;
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -4605,6 +4644,45 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#zubehoer-heckstossstange-lkw-schild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LKW-SCHILD
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LKW-SCHILD">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#truck_plate-x-y-z_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        truck_plate: (x, y, z)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#truck_plate_bone-knochen-id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        truck_plate_bone: &lt;Knochen-ID&gt;
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -5449,7 +5527,7 @@ Firmenauflieger: /def/vehicle/trailer/xxxx/chassis_xxxx.v3def
 </code></pre></div>
 <h4 id="chassis-auflieger-allgemein">ALLGEMEIN<a class="headerlink" href="#chassis-auflieger-allgemein" title="Permanent link">&para;</a></h4>
 <h5 id="truck_plate-x-y-z"><code>truck_plate: (x, y, z)</code><a class="headerlink" href="#truck_plate-x-y-z" title="Permanent link">&para;</a></h5>
-<p>Kennzeichen des ziehenden Lkw an spanischen Aufliegern und Anhängern (rotes R-Schild oder grünes Kurzzeitschild P), in der Landesform des Lkw: Mitte des Lkw-Schilds im Chassis-Modell in Metern, genau so, wie ZModeler die Koordinaten anzeigt (absolute Lage, kein Abstand zum Kennzeichen-Locator). Das Schild ist 480 x 100 mm und steht wie das eigene Kennzeichen des Aufliegers (nach hinten).</p>
+<p>Kennzeichen des ziehenden Lkw an spanischen Aufliegern und Anhängern (rotes R-Schild oder grünes Kurzzeitschild P), in der Landesform des Lkw: Mitte des Lkw-Schilds im Chassis-Modell in Metern, genau so, wie ZModeler die Koordinaten anzeigt (absolute Lage, kein Abstand zum Kennzeichen-Locator). Das Schild ist 480 x 100 mm und steht wie das eigene Kennzeichen des Aufliegers (nach hinten). Eine Heckstossstange mit eigenem truck_plate gilt statt dieses Eintrags (siehe ZUBEHOER HECKSTOSSSTANGE).</p>
 <ul>
 <li>angekuppelt: das Kennzeichen des Lkw davor</li>
 <li>abgekuppelt (abgestellt, Werkstatt, Konfigurator): das Kennzeichen des Lkw, dem der Auflieger in der Garage fest zugewiesen ist, sonst das des zuletzt angekuppelten Lkw (wird im Spielstand gemerkt)</li>
@@ -5948,6 +6026,18 @@ anim_distance: 2
 <h5 id="anim_distance-meter"><code>anim_distance: &lt;Meter&gt;</code><a class="headerlink" href="#anim_distance-meter" title="Permanent link">&para;</a></h5>
 <p>Meter. "detached" nur, wenn hinten nichts angekuppelt ist und kein Teil des eigenen Doubles näher steht (Ende zu Ende), damit die Stossstange die Türen nicht blockiert, wenn die Teile zum Beladen dicht hintereinander stehen</p>
 <p><em>Standard: 2</em></p>
+<h4 id="zubehoer-heckstossstange-lkw-schild">LKW-SCHILD<a class="headerlink" href="#zubehoer-heckstossstange-lkw-schild" title="Permanent link">&para;</a></h4>
+<p>Lkw-Schild an spanischen Aufliegern (siehe CHASSIS AUFLIEGER, truck_plate): ein Eintrag hier gilt statt des Eintrags im Chassis, an jedem Chassis mit dieser Heckstossstange, beim Wechsel der Stossstange (auch im Shop) sofort. Hat das Chassis keinen Eintrag, bekommen nur Auflieger mit einer solchen Stossstange ein Lkw-Schild.</p>
+<h5 id="truck_plate-x-y-z_1"><code>truck_plate: (x, y, z)</code><a class="headerlink" href="#truck_plate-x-y-z_1" title="Permanent link">&para;</a></h5>
+<p>Mitte des Lkw-Schilds in Metern, gemessen vom Root der Heckstossstange (Koordinaten des Stossstangen-Modells, genau so, wie ZModeler sie anzeigt). Das Schild steht wie das Hauptkennzeichen am ersten Locator "r_lp" der Stossstange.</p>
+<div class="highlight"><pre><span></span><code>truck_plate: (-0.131005, 0.104637, 0.045499)
+</code></pre></div>
+<p><em>Standard: Eintrag des Chassis</em></p>
+<h5 id="truck_plate_bone-knochen-id"><code>truck_plate_bone: &lt;Knochen-ID&gt;</code><a class="headerlink" href="#truck_plate_bone-knochen-id" title="Permanent link">&para;</a></h5>
+<p>Knochen, mit dem das Lkw-Schild bei animierten Stossstangen mitwandert (ID wie in ZModeler). Der Knochen sitzt an der Stelle von truck_plate; das Schild macht seine Bewegung aus der Ruhelage mit (Klappen, Drehen), wie Locatoren an gleichnamigen Knochen. truck_plate in der Ruhelage des Modells messen, so wie ZModeler es ohne Animation zeigt - welches Bild der .pma gerade läuft, ist egal.</p>
+<div class="highlight"><pre><span></span><code>truck_plate_bone: 4
+</code></pre></div>
+<p><em>Standard: kein Knochen (Schild fest an der Stossstange)</em></p>
 <h3 id="zubehoer-spiegel">ZUBEHOER SPIEGEL<a class="headerlink" href="#zubehoer-spiegel" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/vehicle/truck/xxxx/accessory/mirror/xxxx.v3def
 (ebenso s_mirror, f_mirror und andere Spiegel-Ordner, deren Name auf "mirror"
