@@ -5540,10 +5540,10 @@ company trailer: /def/vehicle/trailer/xxxx/chassis_xxxx.v3def
 <p>license plate of the towing truck on Spanish trailers (red R plate or green temporary plate P), in the truck's own country design: centre of the truck plate in the chassis model in metres, exactly as ZModeler shows the coordinates (absolute position, not an offset from the plate locator). The plate is 480 x 100 mm and faces the same way as the trailer's own plate (to the rear). A rear bumper with its own truck_plate is used instead of this entry (see ACCESSORY REAR BUMPER).</p>
 <ul>
 <li>coupled: the plate of the truck in front</li>
-<li>uncoupled (parked, service, configurator): the plate of the truck the trailer is assigned to in the garage, otherwise the plate of the truck it was last coupled to (kept in the save)</li>
+<li>uncoupled (parked): the plate of the truck the trailer is assigned to in the garage, otherwise the plate of the truck it was last coupled to (kept in the save)</li>
 <li>never coupled: no truck plate</li>
 <li>applies to own trailers, company (job) trailers and AI traffic trailers; a Spanish AI truck then gives its trailer an R plate of its own</li>
-<li>drawn wherever the game draws the trailer's own plate (driving, service, configurator)</li>
+<li>in the trailer configurator: with a truck in the scene ("couple truck") its plate, without a truck only the trailer's own plate</li>
 </ul>
 <div class="highlight"><pre><span></span><code>truck_plate: (-0.131005, 0.544637, 5.277499)
 </code></pre></div>
