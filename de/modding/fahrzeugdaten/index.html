@@ -2017,6 +2017,34 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#chassis-auflieger-kennzeichen" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        KENNZEICHEN DES LKW
+
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="KENNZEICHEN DES LKW">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#truck_plate-x-y-z" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_plate: (x, y, z)
+
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
         
       </ul>
     </nav>
@@ -4182,6 +4210,34 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#chassis-auflieger-kennzeichen" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        KENNZEICHEN DES LKW
+
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="KENNZEICHEN DES LKW">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#truck_plate-x-y-z" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        truck_plate: (x, y, z)
+
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
         
       </ul>
     </nav>
@@ -5781,6 +5837,20 @@ swp_stop_angle: 90
 <h5 id="swp_stop_angle-grad"><code>swp_stop_angle: &lt;Grad&gt;</code><a class="headerlink" href="#swp_stop_angle-grad" title="Permanent link">&para;</a></h5>
 <p>Klappwinkel nach hinten unten, über 0 bis 180</p>
 <p><em>Standard: 90</em></p>
+<h4 id="chassis-auflieger-kennzeichen">KENNZEICHEN DES LKW<a class="headerlink" href="#chassis-auflieger-kennzeichen" title="Permanent link">&para;</a></h4>
+<p>Spanische Auflieger und Anhänger (rotes R-Schild oder grünes Kurzzeitschild P) tragen neben ihrem eigenen Kennzeichen das Kennzeichen des ziehenden Lkw, in dessen Landesform. Die Lage steht in der Chassis-v3def des Aufliegers; ohne Eintrag wird kein Lkw-Schild gezeichnet.</p>
+<ul>
+<li>angekuppelt: das Kennzeichen des Lkw davor</li>
+<li>abgekuppelt (abgestellt, Werkstatt, Konfigurator): das Kennzeichen des Lkw, dem der Auflieger in der Garage fest zugewiesen ist, sonst das des zuletzt angekuppelten Lkw (wird im Spielstand gemerkt)</li>
+<li>noch nie angekuppelt: kein Lkw-Schild</li>
+<li>gilt für eigene Auflieger, Firmen-(Auftrags-)Auflieger und Auflieger im KI-Verkehr; ein spanischer Lkw im KI-Verkehr gibt seinem Auflieger dann ein eigenes R-Schild</li>
+<li>gezeichnet überall, wo das Spiel das eigene Kennzeichen des Aufliegers zeichnet (Fahrt, Werkstatt, Konfigurator)</li>
+</ul>
+<h5 id="truck_plate-x-y-z"><code>truck_plate: (x, y, z)</code><a class="headerlink" href="#truck_plate-x-y-z" title="Permanent link">&para;</a></h5>
+<p>Mitte des Lkw-Schilds im Chassis-Modell in Metern, genau so, wie ZModeler die Koordinaten anzeigt (absolute Lage, kein Abstand zum Kennzeichen-Locator). Das Schild ist 480 x 100 mm und steht wie das eigene Kennzeichen des Aufliegers (nach hinten).</p>
+<div class="highlight"><pre><span></span><code>truck_plate: (-0.131005, 0.544637, 5.277499)
+</code></pre></div>
+<p><em>Standard: kein Lkw-Schild</em></p>
 <h3 id="chassis-alle-lkw-und-auflieger">CHASSIS ALLE (Lkw und Auflieger)<a class="headerlink" href="#chassis-alle-lkw-und-auflieger" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/vehicle/truck/xxxx/chassis/xxxx.v3def
 /def/vehicle/trailer_owned/xxxx/chassis/xxxx.v3def
