@@ -1526,6 +1526,17 @@
   
 </li>
         
+                    <li class="md-nav__item">
+  <a href="#uk_plate-x-y-z" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        uk_plate: (x, y, z)
+
+    </span>
+  </a>
+  
+</li>
+        
           <li class="md-nav__item">
   <a href="#type-semitrailer-dolly-drawbar-centeraxle-swapbody" class="md-nav__link">
     <span class="md-ellipsis">
@@ -2457,6 +2468,45 @@
     <span class="md-ellipsis">
       
         truck_plate_bone: &lt;bone ID&gt;
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#accessory-rear-bumper-uk-schild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UK TRAILER PLATE
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="UK TRAILER PLATE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uk_plate-x-y-z_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        uk_plate: (x, y, z)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uk_plate_bone-bone-id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        uk_plate_bone: &lt;bone ID&gt;
       
     </span>
   </a>
@@ -3741,6 +3791,17 @@
   
 </li>
         
+                    <li class="md-nav__item">
+  <a href="#uk_plate-x-y-z" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        uk_plate: (x, y, z)
+
+    </span>
+  </a>
+  
+</li>
+        
           <li class="md-nav__item">
   <a href="#type-semitrailer-dolly-drawbar-centeraxle-swapbody" class="md-nav__link">
     <span class="md-ellipsis">
@@ -4683,6 +4744,45 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#accessory-rear-bumper-uk-schild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UK TRAILER PLATE
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="UK TRAILER PLATE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uk_plate-x-y-z_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        uk_plate: (x, y, z)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uk_plate_bone-bone-id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        uk_plate_bone: &lt;bone ID&gt;
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -5268,7 +5368,7 @@
 
 
 <h1 id="vehicle-data">Vehicle data<a class="headerlink" href="#vehicle-data" title="Permanent link">&para;</a></h1>
-<p>Taxes and road charges of the own registration (vehicle tax in Germany, Austria, Switzerland, France, Italy, Poland, Czechia, Slovakia, Hungary, Greece, Romania, Bulgaria, Slovenia, Croatia, Serbia, Montenegro, North Macedonia, Bosnia and Herzegovina, Albania, Turkey, Russia, Lithuania, Latvia, Estonia, Kosovo, Belgium, the Netherlands, Luxembourg, Denmark, Sweden, Norway, Finland, Iceland, Portugal and Spain, Swiss LSVA) need data about a vehicle. Most of it is read from the vehicle's own .sii files:</p>
+<p>Taxes and road charges of the own registration (vehicle tax in Germany, Austria, Switzerland, France, Italy, Poland, Czechia, Slovakia, Hungary, Greece, Romania, Bulgaria, Slovenia, Croatia, Serbia, Montenegro, North Macedonia, Bosnia and Herzegovina, Albania, Turkey, Russia, Lithuania, Latvia, Estonia, Kosovo, Belgium, the Netherlands, Luxembourg, Denmark, Sweden, Norway, Finland, Iceland, Portugal, Spain and the United Kingdom, Swiss LSVA) need data about a vehicle. Most of it is read from the vehicle's own .sii files:</p>
 <table class="kv">
 <tr><td>engine .sii</td><td>power (info[] &quot;... (270@@kw@@)&quot;, otherwise from torque and torque_curve[]), displacement (volume), electric (type: electric)</td></tr>
 <tr><td>chassis .sii</td><td>number of axles (residual_travel[]), empty weight (truck: sum of kerb_weight[], trailer: trailer_mass)</td></tr>
@@ -5304,6 +5404,10 @@ whose name starts with "chassis")
 <div class="highlight"><pre><span></span><code>accessory      /def/vehicle/trailer_owned/your_trailer/accessory/r_bumper/your_bumper.sii
             -&gt; /def/vehicle/trailer_owned/your_trailer/accessory/r_bumper/your_bumper.v3def
                (rear bumpers, see "ACCESSORY REAR BUMPER" under "Keys")
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>body           /def/vehicle/trailer_owned/your_trailer/body/your_body.sii
+            -&gt; /def/vehicle/trailer_owned/your_trailer/body/your_body.v3def
+               (trailer body, uk_plate only, see "TRAILER CHASSIS")
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>mirror         /def/vehicle/truck/your_truck/accessory/mirror/your_mirror.sii
             -&gt; /def/vehicle/truck/your_truck/accessory/mirror/your_mirror.v3def
@@ -5548,6 +5652,18 @@ company trailer: /def/vehicle/trailer/xxxx/chassis_xxxx.v3def
 <div class="highlight"><pre><span></span><code>truck_plate: (-0.131005, 0.544637, 5.277499)
 </code></pre></div>
 <p><em>Default: no truck plate</em></p>
+<h5 id="uk_plate-x-y-z"><code>uk_plate: (x, y, z)</code><a class="headerlink" href="#uk_plate-x-y-z" title="Permanent link">&para;</a></h5>
+<p>own DVLA trailer plate on British trailers (kind "DVLA registration (international)": 1 letter + 7 digits on two lines, white, 216 x 151 mm): centre of the plate in the chassis model in metres, exactly as ZModeler shows the coordinates (absolute position, not an offset from the plate locator). The plate faces the same way as the trailer's own plate (to the rear). A body or rear bumper with its own uk_plate is used instead of this entry (rear bumper before body before chassis).</p>
+<ul>
+<li>at the normal plate position a British trailer always shows the plate of the towing truck (copy; which truck: as for truck_plate), without a truck it stays empty - no entry needed for that</li>
+<li>without uk_plate (chassis, body, rear bumper) no trailer plate of its own</li>
+<li>body: the same line in the .v3def next to the body .sii (/def/vehicle/trailer_owned/xxxx/body/xxxx.v3def), coordinates of the body model; no bone</li>
+<li>applies to own trailers, company (job) trailers and AI traffic trailers</li>
+<li>truck_plate is for Spain only, uk_plate for the United Kingdom only</li>
+</ul>
+<div class="highlight"><pre><span></span><code>uk_plate: (0.950000, 3.600000, 13.560000)
+</code></pre></div>
+<p><em>Default: no trailer plate of its own</em></p>
 <h5 id="type-semitrailer-dolly-drawbar-centeraxle-swapbody"><code>type: semitrailer | dolly | drawbar | centeraxle | swapbody</code><a class="headerlink" href="#type-semitrailer-dolly-drawbar-centeraxle-swapbody" title="Permanent link">&para;</a></h5>
 <p>kind of this part, as it is in reality</p>
 <ul>
@@ -6062,6 +6178,18 @@ anim_distance: 2
 <h5 id="truck_plate_bone-bone-id"><code>truck_plate_bone: &lt;bone ID&gt;</code><a class="headerlink" href="#truck_plate_bone-bone-id" title="Permanent link">&para;</a></h5>
 <p>bone the truck plate moves with on animated bumpers (ID as in ZModeler). The bone sits at the position of truck_plate; the plate follows its movement from the rest pose (folding, turning), like locators on bones of the same name. Measure truck_plate in the rest pose of the model, as ZModeler shows it without animation - it does not matter which frame of the .pma is playing.</p>
 <div class="highlight"><pre><span></span><code>truck_plate_bone: 4
+</code></pre></div>
+<p><em>Default: no bone (plate fixed to the bumper)</em></p>
+<h4 id="accessory-rear-bumper-uk-schild">UK TRAILER PLATE<a class="headerlink" href="#accessory-rear-bumper-uk-schild" title="Permanent link">&para;</a></h4>
+<p>own DVLA trailer plate on British trailers (see TRAILER CHASSIS, uk_plate): an entry here is used instead of the body and chassis entries, on every chassis with this rear bumper, right away when the bumper is changed (also in the shop).</p>
+<h5 id="uk_plate-x-y-z_1"><code>uk_plate: (x, y, z)</code><a class="headerlink" href="#uk_plate-x-y-z_1" title="Permanent link">&para;</a></h5>
+<p>centre of the trailer plate in metres, measured from the root of the rear bumper (coordinates of the bumper model, exactly as ZModeler shows them). The plate is oriented like the main plate at the first "r_lp" locator of the bumper.</p>
+<div class="highlight"><pre><span></span><code>uk_plate: (0.650000, 0.104637, 0.045499)
+</code></pre></div>
+<p><em>Default: the body or chassis entry</em></p>
+<h5 id="uk_plate_bone-bone-id"><code>uk_plate_bone: &lt;bone ID&gt;</code><a class="headerlink" href="#uk_plate_bone-bone-id" title="Permanent link">&para;</a></h5>
+<p>bone the trailer plate moves with on animated bumpers (ID as in ZModeler), exactly like truck_plate_bone. Measure uk_plate in the rest pose of the model.</p>
+<div class="highlight"><pre><span></span><code>uk_plate_bone: 4
 </code></pre></div>
 <p><em>Default: no bone (plate fixed to the bumper)</em></p>
 <h3 id="accessory-mirror">ACCESSORY MIRROR<a class="headerlink" href="#accessory-mirror" title="Permanent link">&para;</a></h3>
