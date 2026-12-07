@@ -2998,6 +2998,34 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#body-lkw-schild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TRUCK PLATE
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TRUCK PLATE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#truck_plate-x-y-z_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        truck_plate: (x, y, z)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#body-uk-schild" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5291,6 +5319,34 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#body-lkw-schild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TRUCK PLATE
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TRUCK PLATE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#truck_plate-x-y-z_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        truck_plate: (x, y, z)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#body-uk-schild" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5693,11 +5749,12 @@ company trailer: /def/vehicle/trailer/xxxx/chassis_xxxx.v3def
 </code></pre></div>
 <h4 id="trailer-chassis-allgemein">GENERAL<a class="headerlink" href="#trailer-chassis-allgemein" title="Permanent link">&para;</a></h4>
 <h5 id="truck_plate-x-y-z"><code>truck_plate: (x, y, z)</code><a class="headerlink" href="#truck_plate-x-y-z" title="Permanent link">&para;</a></h5>
-<p>license plate of the towing truck on Spanish trailers (red R plate or green temporary plate P), in the truck's own country design: centre of the truck plate in the chassis model in metres, exactly as ZModeler shows the coordinates (absolute position, not an offset from the plate locator). The plate is 480 x 100 mm and faces the same way as the trailer's own plate (to the rear). A rear bumper with its own truck_plate is used instead of this entry (see ACCESSORY REAR BUMPER).</p>
+<p>license plate of the towing truck on Spanish trailers (red R plate or green temporary plate P), in the truck's own country design: centre of the truck plate in the chassis model in metres, exactly as ZModeler shows the coordinates (absolute position, not an offset from the plate locator). The plate is 480 x 100 mm and faces the same way as the trailer's own plate (to the rear). A body or rear bumper with its own truck_plate is used instead of this entry (rear bumper before body before chassis).</p>
 <ul>
 <li>coupled: the plate of the truck in front</li>
 <li>uncoupled (parked): the plate of the truck the trailer is assigned to in the garage, otherwise the plate of the truck it was last coupled to (kept in the save)</li>
 <li>never coupled: no truck plate</li>
+<li>body: own entry in the body v3def (see BODY)</li>
 <li>applies to own trailers, company (job) trailers and AI traffic trailers; a Spanish AI truck then gives its trailer an R plate of its own</li>
 <li>in the trailer configurator: with a truck in the scene ("couple truck") its plate, without a truck only the trailer's own plate</li>
 </ul>
@@ -6221,12 +6278,12 @@ anim_distance: 2
 <p>metres. "detached" only when nothing is coupled behind and no part of the own double is closer than this (end to end), so the bumper does not block the doors when the parts stand close together for loading</p>
 <p><em>Default: 2</em></p>
 <h4 id="accessory-rear-bumper-lkw-schild">TRUCK PLATE<a class="headerlink" href="#accessory-rear-bumper-lkw-schild" title="Permanent link">&para;</a></h4>
-<p>truck plate on Spanish trailers (see TRAILER CHASSIS, truck_plate): an entry here is used instead of the chassis entry, on every chassis with this rear bumper, right away when the bumper is changed (also in the shop). If the chassis has no entry, only trailers with such a bumper get a truck plate.</p>
+<p>truck plate on Spanish trailers (see TRAILER CHASSIS, truck_plate): an entry here is used instead of the body and chassis entries, on every chassis with this rear bumper, right away when the bumper is changed (also in the shop). If neither chassis nor body has an entry, only trailers with such a bumper get a truck plate.</p>
 <h5 id="truck_plate-x-y-z_1"><code>truck_plate: (x, y, z)</code><a class="headerlink" href="#truck_plate-x-y-z_1" title="Permanent link">&para;</a></h5>
 <p>centre of the truck plate in metres, measured from the root of the rear bumper (coordinates of the bumper model, exactly as ZModeler shows them). The plate is oriented like the main plate at the first "r_lp" locator of the bumper.</p>
 <div class="highlight"><pre><span></span><code>truck_plate: (-0.131005, 0.104637, 0.045499)
 </code></pre></div>
-<p><em>Default: the chassis entry</em></p>
+<p><em>Default: the body or chassis entry</em></p>
 <h5 id="truck_plate_bone-bone-id"><code>truck_plate_bone: &lt;bone ID&gt;</code><a class="headerlink" href="#truck_plate_bone-bone-id" title="Permanent link">&para;</a></h5>
 <p>bone the truck plate moves with on animated bumpers (ID as in ZModeler). The bone sits at the position of truck_plate; the plate follows its movement from the rest pose (folding, turning), like locators on bones of the same name. Measure truck_plate in the rest pose of the model, as ZModeler shows it without animation - it does not matter which frame of the .pma is playing.</p>
 <div class="highlight"><pre><span></span><code>truck_plate_bone: 4
@@ -6366,6 +6423,13 @@ the truck that has the lines is read)
 <p><em>Default: wood</em></p>
 <h5 id="floor-woodx1x2"><code>floor[]: "wood|x1|x2"</code><a class="headerlink" href="#floor-woodx1x2" title="Permanent link">&para;</a></h5>
 <p>"metal|x1|x2" = strip with a different deck (see README_lashing_data)</p>
+<h4 id="body-lkw-schild">TRUCK PLATE<a class="headerlink" href="#body-lkw-schild" title="Permanent link">&para;</a></h4>
+<p>truck plate on Spanish trailers (see TRAILER CHASSIS, truck_plate): an entry here is used instead of the chassis entry, on every chassis with this body. A rear bumper with its own truck_plate takes priority.</p>
+<h5 id="truck_plate-x-y-z_2"><code>truck_plate: (x, y, z)</code><a class="headerlink" href="#truck_plate-x-y-z_2" title="Permanent link">&para;</a></h5>
+<p>centre of the truck plate in metres, coordinates of the body model, exactly as ZModeler shows them. The plate faces the same way as the trailer's own plate (to the rear).</p>
+<div class="highlight"><pre><span></span><code>truck_plate: (-0.131005, 0.544637, 13.560000)
+</code></pre></div>
+<p><em>Default: the chassis entry</em></p>
 <h4 id="body-uk-schild">UK TRAILER PLATE<a class="headerlink" href="#body-uk-schild" title="Permanent link">&para;</a></h4>
 <p>own DVLA trailer plate on British trailers (see TRAILER CHASSIS, uk_plate): an entry here is used instead of the chassis entry, on every chassis with this body. A rear bumper with its own uk_plate takes priority.</p>
 <h5 id="uk_plate-x-y-z_2"><code>uk_plate: (x, y, z)</code><a class="headerlink" href="#uk_plate-x-y-z_2" title="Permanent link">&para;</a></h5>
