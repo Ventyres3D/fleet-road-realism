@@ -2997,6 +2997,34 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#body-uk-schild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UK TRAILER PLATE
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="UK TRAILER PLATE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uk_plate-x-y-z_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        uk_plate: (x, y, z)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -5262,6 +5290,34 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#body-uk-schild" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UK TRAILER PLATE
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="UK TRAILER PLATE">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uk_plate-x-y-z_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        uk_plate: (x, y, z)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -5404,10 +5460,6 @@ whose name starts with "chassis")
 <div class="highlight"><pre><span></span><code>accessory      /def/vehicle/trailer_owned/your_trailer/accessory/r_bumper/your_bumper.sii
             -&gt; /def/vehicle/trailer_owned/your_trailer/accessory/r_bumper/your_bumper.v3def
                (rear bumpers, see "ACCESSORY REAR BUMPER" under "Keys")
-</code></pre></div>
-<div class="highlight"><pre><span></span><code>body           /def/vehicle/trailer_owned/your_trailer/body/your_body.sii
-            -&gt; /def/vehicle/trailer_owned/your_trailer/body/your_body.v3def
-               (trailer body, uk_plate only, see "TRAILER CHASSIS")
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>mirror         /def/vehicle/truck/your_truck/accessory/mirror/your_mirror.sii
             -&gt; /def/vehicle/truck/your_truck/accessory/mirror/your_mirror.v3def
@@ -5657,7 +5709,7 @@ company trailer: /def/vehicle/trailer/xxxx/chassis_xxxx.v3def
 <ul>
 <li>at the normal plate position a British trailer always shows the plate of the towing truck (copy; which truck: as for truck_plate), without a truck it stays empty - no entry needed for that</li>
 <li>without uk_plate (chassis, body, rear bumper) no trailer plate of its own</li>
-<li>body: the same line in the .v3def next to the body .sii (/def/vehicle/trailer_owned/xxxx/body/xxxx.v3def), coordinates of the body model; no bone</li>
+<li>body: own entry in the body v3def (see BODY)</li>
 <li>applies to own trailers, company (job) trailers and AI traffic trailers</li>
 <li>truck_plate is for Spain only, uk_plate for the United Kingdom only</li>
 </ul>
@@ -6314,6 +6366,13 @@ the truck that has the lines is read)
 <p><em>Default: wood</em></p>
 <h5 id="floor-woodx1x2"><code>floor[]: "wood|x1|x2"</code><a class="headerlink" href="#floor-woodx1x2" title="Permanent link">&para;</a></h5>
 <p>"metal|x1|x2" = strip with a different deck (see README_lashing_data)</p>
+<h4 id="body-uk-schild">UK TRAILER PLATE<a class="headerlink" href="#body-uk-schild" title="Permanent link">&para;</a></h4>
+<p>own DVLA trailer plate on British trailers (see TRAILER CHASSIS, uk_plate): an entry here is used instead of the chassis entry, on every chassis with this body. A rear bumper with its own uk_plate takes priority.</p>
+<h5 id="uk_plate-x-y-z_2"><code>uk_plate: (x, y, z)</code><a class="headerlink" href="#uk_plate-x-y-z_2" title="Permanent link">&para;</a></h5>
+<p>centre of the trailer plate in metres, coordinates of the body model, exactly as ZModeler shows them. The plate faces the same way as the trailer's own plate (to the rear).</p>
+<div class="highlight"><pre><span></span><code>uk_plate: (0.950000, 3.600000, 13.560000)
+</code></pre></div>
+<p><em>Default: the chassis entry</em></p>
 <h3 id="company-trailer-driver-tours">COMPANY TRAILER DRIVER TOURS<a class="headerlink" href="#company-trailer-driver-tours" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/vehicle/trailer/xxxx.v3def (next to the .sui)
 </code></pre></div>
