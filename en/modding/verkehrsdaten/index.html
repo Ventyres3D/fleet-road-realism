@@ -2708,7 +2708,7 @@
 <p>Police fines in the country, sub-block <code>fine :</code>. Amount in EUR or a range (e.g. <code>disobey: 300 700</code>). Without the block there is no extra fine.</p>
 <table class="kv">
 <tr><td>disobey</td><td>the player does not follow the police's instructions (does not follow during a police check and is more than 300 m away from the patrol car for 30 seconds) – added to the fine for the offence</td></tr>
-<tr><td>disobey_resident</td><td>the same when the player's headquarters is in the country – read, but not applied yet</td></tr>
+<tr><td>disobey_resident</td><td>the same when the player's headquarters is in this country – then applies instead of <code>disobey</code>; without the line <code>disobey</code> applies</td></tr>
 </table>
 <h3 id="speed-limits-v3def">SPEED OF CARS WITH TRAILER<a class="headerlink" href="#speed-limits-v3def" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/country/&lt;country&gt;/speed_limits.v3def

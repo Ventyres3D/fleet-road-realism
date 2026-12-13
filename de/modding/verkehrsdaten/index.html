@@ -2708,7 +2708,7 @@
 <p>Bußgeld der Polizei im Land, Unterblock <code>fine :</code>. Betrag in EUR oder eine Spanne (z. B. <code>disobey: 300 700</code>). Ohne Block gibt es kein zusätzliches Bußgeld.</p>
 <table class="kv">
 <tr><td>disobey</td><td>der Spieler befolgt die Weisung der Polizei nicht (folgt bei einer Polizeikontrolle nicht und ist 30 Sekunden lang mehr als 300 m vom Streifenwagen weg) – kommt zur Strafe des Verstoßes dazu</td></tr>
-<tr><td>disobey_resident</td><td>dasselbe, wenn die Hauptgarage des Spielers im Land liegt – wird gelesen, aber noch nicht angewendet</td></tr>
+<tr><td>disobey_resident</td><td>dasselbe, wenn die Hauptgarage des Spielers in diesem Land liegt – gilt dann statt <code>disobey</code>; ohne Zeile gilt <code>disobey</code></td></tr>
 </table>
 <h3 id="speed-limits-v3def">TEMPO PKW MIT ANHÄNGER<a class="headerlink" href="#speed-limits-v3def" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/country/&lt;land&gt;/speed_limits.v3def
