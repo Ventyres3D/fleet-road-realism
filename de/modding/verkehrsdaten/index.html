@@ -1674,6 +1674,16 @@
 
 </li>
 
+        <li class="md-nav__item">
+  <a href="#block-police" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Block police (optional)
+
+    </span>
+  </a>
+</li>
+
       </ul>
     </nav>
 
@@ -2377,6 +2387,16 @@
 
 </li>
 
+        <li class="md-nav__item">
+  <a href="#block-police" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Block police (optional)
+
+    </span>
+  </a>
+</li>
+
       </ul>
     </nav>
 
@@ -2509,14 +2529,14 @@
 <div class="highlight"><pre><span></span><code>Global         /def/traffic_data.v3def
                wird jedes Mal mitgelesen, wenn das Spiel /def/traffic_data.sii lädt
 </code></pre></div>
-<div class="highlight"><pre><span></span><code>Land           /def/country/&lt;land&gt;.v3def   (Block traffic und Block emergency)
+<div class="highlight"><pre><span></span><code>Land           /def/country/&lt;land&gt;.v3def   (Blöcke traffic, emergency und police)
                &lt;land&gt; = Token des Landes, z. B. germany
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>Gespanne       /def/country/&lt;land&gt;/speed_limits.v3def
                /def/country/&lt;land&gt;/speed_limits_night.v3def
                Tempo Pkw mit Anhänger, neben der speed_limits.sii des Spiels
 </code></pre></div>
-<p>Die globale Datei gibt es nur einmal: Eine Mod, die sie mitbringt, ersetzt die von Fleet &amp; Road Realism ganz und muss alle Blöcke enthalten (nur die Blöcke <code>ai</code> und <code>emergency</code> sind optional). Fehlt die Datei, läuft der Verkehr wie im Spiel. Fehlt ein Pflichteintrag oder hat er die falsche Anzahl Zahlen, steht das als Fehler im Log und die ganze Datei wird nicht verwendet.</p>
+<p>Die globale Datei gibt es nur einmal: Eine Mod, die sie mitbringt, ersetzt die von Fleet &amp; Road Realism ganz und muss alle Blöcke enthalten (nur die Blöcke <code>ai</code>, <code>emergency</code> und <code>police</code> sind optional). Fehlt die Datei, läuft der Verkehr wie im Spiel. Fehlt ein Pflichteintrag oder hat er die falsche Anzahl Zahlen, steht das als Fehler im Log und die ganze Datei wird nicht verwendet.</p>
 <p>Die Beispiele im Ordner def/ dieses Pakets zeigen das Format.</p>
 <h2 id="format">Format<a class="headerlink" href="#format" title="Permanent link">&para;</a></h2>
 <p>block :<br>{<br>schlüssel: zahl zahl ...<br>}</p>
@@ -2684,6 +2704,12 @@
 <tr><td>block_police</td><td>nur wo das Land die Behinderung der Polizei eigens bestraft</td></tr>
 <tr><td>corridor_road</td><td>Rettungsgasse außerhalb der Autobahn, nur wo das Land dafür einen eigenen Betrag hat</td></tr>
 </table>
+<h4 id="block-police">Block police (optional)<a class="headerlink" href="#block-police" title="Permanent link">&para;</a></h4>
+<p>Bußgeld der Polizei im Land, Unterblock <code>fine :</code>. Betrag in EUR oder eine Spanne (z. B. <code>disobey: 300 700</code>). Ohne Block gibt es kein zusätzliches Bußgeld.</p>
+<table class="kv">
+<tr><td>disobey</td><td>der Spieler befolgt die Weisung der Polizei nicht (folgt bei einer Polizeikontrolle nicht und ist 30 Sekunden lang mehr als 300 m vom Streifenwagen weg) – kommt zur Strafe des Verstoßes dazu</td></tr>
+<tr><td>disobey_resident</td><td>dasselbe, wenn die Hauptgarage des Spielers im Land liegt – wird gelesen, aber noch nicht angewendet</td></tr>
+</table>
 <h3 id="speed-limits-v3def">TEMPO PKW MIT ANHÄNGER<a class="headerlink" href="#speed-limits-v3def" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/country/&lt;land&gt;/speed_limits.v3def
 /def/country/&lt;land&gt;/speed_limits_night.v3def   (Nachtwerte, optional)
@@ -2827,6 +2853,14 @@ block: 240
 block_crash: 320
 corridor: 240
 corridor_crash: 320
+}
+}
+
+police :
+{
+fine :
+{
+disobey: 500
 }
 }
 </code></pre></div>

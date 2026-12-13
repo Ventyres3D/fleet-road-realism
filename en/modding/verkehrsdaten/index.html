@@ -1674,6 +1674,16 @@
 
 </li>
 
+        <li class="md-nav__item">
+  <a href="#block-police" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Block police (optional)
+
+    </span>
+  </a>
+</li>
+
       </ul>
     </nav>
 
@@ -2377,6 +2387,16 @@
 
 </li>
 
+        <li class="md-nav__item">
+  <a href="#block-police" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Block police (optional)
+
+    </span>
+  </a>
+</li>
+
       </ul>
     </nav>
 
@@ -2509,14 +2529,14 @@
 <div class="highlight"><pre><span></span><code>Global         /def/traffic_data.v3def
                read every time the game loads /def/traffic_data.sii
 </code></pre></div>
-<div class="highlight"><pre><span></span><code>Country        /def/country/&lt;country&gt;.v3def   (block traffic and block emergency)
+<div class="highlight"><pre><span></span><code>Country        /def/country/&lt;country&gt;.v3def   (blocks traffic, emergency and police)
                &lt;country&gt; = country token, e.g. germany
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>Combinations   /def/country/&lt;country&gt;/speed_limits.v3def
                /def/country/&lt;country&gt;/speed_limits_night.v3def
                speed of cars with trailer, next to the game's speed_limits.sii
 </code></pre></div>
-<p>There is only one global file: a mod that ships it replaces the one of Fleet &amp; Road Realism completely and must contain all blocks (only the blocks <code>ai</code> and <code>emergency</code> are optional). A missing file means traffic runs as in the game. A missing required entry or one with the wrong count of numbers is logged as an error and the whole file is not used.</p>
+<p>There is only one global file: a mod that ships it replaces the one of Fleet &amp; Road Realism completely and must contain all blocks (only the blocks <code>ai</code>, <code>emergency</code> and <code>police</code> are optional). A missing file means traffic runs as in the game. A missing required entry or one with the wrong count of numbers is logged as an error and the whole file is not used.</p>
 <p>The examples in the def/ folder of this package show the format.</p>
 <h2 id="format">Format<a class="headerlink" href="#format" title="Permanent link">&para;</a></h2>
 <p>block :<br>{<br>key: number number ...<br>}</p>
@@ -2684,6 +2704,12 @@
 <tr><td>block_police</td><td>only where the country fines obstructing the police separately</td></tr>
 <tr><td>corridor_road</td><td>corridor outside motorways, only where the country has its own amount for it</td></tr>
 </table>
+<h4 id="block-police">Block police (optional)<a class="headerlink" href="#block-police" title="Permanent link">&para;</a></h4>
+<p>Police fines in the country, sub-block <code>fine :</code>. Amount in EUR or a range (e.g. <code>disobey: 300 700</code>). Without the block there is no extra fine.</p>
+<table class="kv">
+<tr><td>disobey</td><td>the player does not follow the police's instructions (does not follow during a police check and is more than 300 m away from the patrol car for 30 seconds) – added to the fine for the offence</td></tr>
+<tr><td>disobey_resident</td><td>the same when the player's headquarters is in the country – read, but not applied yet</td></tr>
+</table>
 <h3 id="speed-limits-v3def">SPEED OF CARS WITH TRAILER<a class="headerlink" href="#speed-limits-v3def" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/country/&lt;country&gt;/speed_limits.v3def
 /def/country/&lt;country&gt;/speed_limits_night.v3def   (night values, optional)
@@ -2827,6 +2853,14 @@ block: 240
 block_crash: 320
 corridor: 240
 corridor_crash: 320
+}
+}
+
+police :
+{
+fine :
+{
+disobey: 500
 }
 }
 </code></pre></div>
