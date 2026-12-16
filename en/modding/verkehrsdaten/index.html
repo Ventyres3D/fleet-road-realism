@@ -2893,7 +2893,7 @@ Controls       /def/vehicle/traffic_storage_control.&lt;mod&gt;.sii
 <p>any other ai_ value the game uses. Which ones these are and the game's values are written to the log on loading (line “KI-Werte des Spiels”).</p>
 <p><em>default: value of the game</em></p>
 <h4 id="emergency">emergency – emergency vehicles (optional)<a class="headerlink" href="#emergency" title="Permanent link">&para;</a></h4>
-<p>How many police, fire and ambulance vehicles are on an emergency run (blue lights, siren, faster). Whether a vehicle is on a run is decided when it appears. How many emergency vehicles are on the road at all is set by the spawn rules (<code>traffic_rule</code>, e.g. <code>s_police</code>). A wrong entry is logged as an error; only that entry then uses its default. Without the block all defaults apply. The player can switch emergency runs off in the options (<em>Emergency runs of police, fire and ambulance</em>).</p>
+<p>How many police, fire and ambulance vehicles are on an emergency run (blue lights, siren, faster). Whether a vehicle is on a run is decided when it appears. How many emergency vehicles are on the road at all is set by the <code>rule[]</code> entries in the block <code>traffic_rule</code>: <code>s_police</code> and <code>s_police_u</code> (police outside towns / in towns), <code>s_medical_r</code> and <code>s_medical_u</code> (ambulance), <code>s_fire_r</code> and <code>s_fire_u</code> (fire brigade). A wrong entry is logged as an error; only that entry then uses its default. Without the block all defaults apply.</p>
 <h5 id="em-police"><code>police: &lt;24 numbers 0 - 1&gt;</code><a class="headerlink" href="#em-police" title="Permanent link">&para;</a></h5>
 <p>share of police vehicles on a run, per hour (0 to 23 o'clock, middle of the hour, blending smoothly in between)</p>
 <p><em>default: 0.30 around the clock</em></p>
@@ -3087,12 +3087,12 @@ rule[]: s_truck_cs_u truck city 0.1
 rule[]: s_truck_c_u truck city 0.1
 rule[]: s_bus_c bus city 0.025
 rule[]: s_bus_t bus city 0.5
-rule[]: s_police car rural 0.06
-rule[]: s_police_u car city 0.19
-rule[]: s_fire_u car city 0.04
-rule[]: s_medical_r car rural 0.04
-rule[]: s_fire_r car rural 0.02
-rule[]: s_medical_u car city 0.08
+rule[]: s_police car rural 0.00014
+rule[]: s_police_u car city 0.0017
+rule[]: s_fire_u car city 0.0007
+rule[]: s_medical_r car rural 0.00015
+rule[]: s_fire_r car rural 0.00006
+rule[]: s_medical_u car city 0.0019
 }
 
 parking :
