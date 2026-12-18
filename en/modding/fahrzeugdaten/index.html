@@ -6756,7 +6756,7 @@ the truck that has the lines is read)
 <p><strong>Wall model</strong> (like couple_model at the locator): origin of the wall model = locator wall_x_n (hinge), z along the wall, y up, x the thickness (the wall lies at x around 0, y 0 … height, z 0 … length).</p>
 <ul>
 <li>locator <code>handle</code> (in the wall model) = point where the player pulls the wall open. Its distance from the z axis is the radius of the wall, used to check the room beside the vehicle</li>
-<li>latches: locator <code>lock_l_n_m</code> (m = 0, 1, 2 …; right lock_r_n_m, rear lock_b_n_m) in the wall model (in its coordinates) or in the body model, on the latch with the wall closed. Orientation does not matter</li>
+<li>latches: in the wall model locator <code>lock_m</code> (lock_0, lock_1 …; in its coordinates – the same wall model can serve several walls) or in the body model locator <code>lock_l_n_m</code> (right lock_r_n_m, rear lock_b_n_m), each on the latch with the wall closed. Orientation does not matter</li>
 <li>the wall folds outwards up to 180 degrees, earlier up to the stop at truck, trailer, cargo or ground</li>
 <li>also for company/job trailers: the same entries in the .v3def next to the body .sii (accessory_trailer_body_data, e.g. /def/vehicle/trailer/xxxx/accessory/body.v3def). Outside the own combination (company yard) the walls are only shown closed</li>
 </ul>

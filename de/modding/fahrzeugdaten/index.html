@@ -6730,7 +6730,7 @@ Zubehör des Lkw, das die Zeilen hat)
 <p><strong>Wandmodell</strong> (wie couple_model am Locator): Nullpunkt des Wandmodells = Locator wall_x_n (Scharnier), z entlang der Wand, y nach oben, x die Dicke (die Wand liegt bei x um 0, y 0 … Höhe, z 0 … Länge).</p>
 <ul>
 <li>Locator <code>handle</code> (im Wandmodell) = Punkt, an dem der Spieler die Wand aufzieht. Sein Abstand zur z-Achse ist der Radius der Wand, damit wird der Platz neben dem Fahrzeug geprüft</li>
-<li>Schlösser: Locator <code>lock_l_n_m</code> (m = 0, 1, 2 …; rechts lock_r_n_m, hinten lock_b_n_m) im Wandmodell (in dessen Koordinaten) oder im Aufbau-Modell, auf dem Schloss bei geschlossener Wand. Ausrichtung egal</li>
+<li>Schlösser: im Wandmodell Locator <code>lock_m</code> (lock_0, lock_1 …; in dessen Koordinaten – dasselbe Wandmodell kann für mehrere Wände dienen) oder im Aufbau-Modell Locator <code>lock_l_n_m</code> (rechts lock_r_n_m, hinten lock_b_n_m), jeweils auf dem Schloss bei geschlossener Wand. Ausrichtung egal</li>
 <li>die Wand klappt nach außen bis 180 Grad, vorher bis zum Anschlag an Lkw, Auflieger, Ladung oder Boden</li>
 <li>auch für Firmen-/Auftragsauflieger: dieselben Einträge in der .v3def neben der Aufbau-.sii (accessory_trailer_body_data, z. B. /def/vehicle/trailer/xxxx/accessory/body.v3def). Außerhalb des eigenen Zugs (Firmenhof) werden die Wände nur zu angezeigt</li>
 </ul>
