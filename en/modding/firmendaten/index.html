@@ -728,6 +728,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/subunternehmer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Subcontractor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/ladungssicherung/" class="md-nav__link">
         
   
@@ -1139,6 +1167,17 @@
   </a>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#1h-subcontractor-contracts" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        1h. Subcontractor (contracts)
+
+    </span>
+  </a>
+  
+</li>
+        
       
         <li class="md-nav__item">
   <a href="#2-container-cargo" class="md-nav__link">
@@ -1282,6 +1321,28 @@
 
               
             
+    <li class="md-nav__item">
+      <a href="../maut/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Truck tolls
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1402,6 +1463,17 @@
   </a>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#1h-subcontractor-contracts" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        1h. Subcontractor (contracts)
+
+    </span>
+  </a>
+  
+</li>
+        
       
         <li class="md-nav__item">
   <a href="#2-container-cargo" class="md-nav__link">
@@ -1676,6 +1748,22 @@ load_mix_in : { ... }        the same on the receiving side
 <li>the active job (GPS) is the player's choice (right-click on a job tile in the main menu, or click the tile and then "Drive here next"), otherwise the nearest destination first unless another job would then miss its delivery time</li>
 <li>the trip and the reservations are saved with the save game</li>
 </ul>
+<h2 id="1h-subcontractor-contracts">1h. Subcontractor (contracts)<a class="headerlink" href="#1h-subcontractor-contracts" title="Permanent link">&para;</a></h2>
+<p>A company can look for a subcontractor: the player drops off own semi-trailers, drawbar trailers or swap bodies at the company, which keeps loading them with cargo from its cargo market (full, partial, mixed load or tour according to load_mix_out), plans return freight like for trailer jobs (1d) and unloads returned units itself.</p>
+<div class="highlight"><pre><span></span><code>subcontract: 2               at most this many units under contract with
+                             this company at the same time; missing or 0 =
+                             the company is not looking for a subcontractor
+contract_ratio: 0.7          probability per game day that the company has
+                             demand (0-1); missing = demand every day
+</code></pre></div>
+<ul>
+<li>shown in the game: from 0.8 "frequent", from 0.5 "regular", below that "rare"</li>
+<li>a city file replaces both lines in that city</li>
+<li>the company reserves one loading lane per unit (loading points or rated bays of a fitting length); more units than free lanes are not possible</li>
+<li>without demand the map does not show the company; existing contracts continue, the unit then waits for suitable cargo</li>
+<li>loading and unloading happen only during the working hours (1a), the duration is the waiting time load or unload (1e)</li>
+<li>doubles and empty swap body carriers cannot be put under contract</li>
+</ul>
 <h2 id="2-container-cargo">2. Container cargo<a class="headerlink" href="#2-container-cargo" title="Permanent link">&para;</a></h2>
 <p>Same folder and same name as the model_area file of the container cargo, only with .v3def, one file per container size:</p>
 <div class="highlight"><pre><span></span><code>/def/vehicle/cargo/your_cargo_c/model_area_20.sii
@@ -1858,6 +1946,13 @@ tour: 10
 mixed: 10
 }
 }
+
+# Subunternehmer: hoechstens so viele eigene Auflieger/Anhaenger/Wechselbruecken gleichzeitig im Vertrag (fehlt oder 0 = kein Angebot),
+# Bedarf je Spieltag 0-1 (fehlt = taeglich)
+# Subcontractor: at most this many own trailers/drawbar trailers/swap bodies under contract at once (missing or 0 = no offer),
+# demand per game day 0-1 (missing = every day)
+subcontract: 2
+contract_ratio: 0.7
 </code></pre></div>
 </details>
 <details class="example">
@@ -1898,6 +1993,11 @@ units_out :
 default: 1-max
 cargo.cement: max
 }
+
+# Dieser Standort nimmt nur einen Subunternehmer-Auflieger und sucht seltener (ersetzt hier die Firmen-Datei)
+# This site takes only one subcontractor trailer and looks for one less often (replaces the company file here)
+subcontract: 1
+contract_ratio: 0.4
 </code></pre></div>
 </details>
 

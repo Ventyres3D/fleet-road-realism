@@ -12,6 +12,7 @@
       
       
         <link rel="prev" href="../ladungssicherung/">
+                      <link rel="next" href="../maut/">
       
       
         
@@ -705,6 +706,34 @@
     
   
     Öffnungszeiten und Wartezeiten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/subunternehmer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Subunternehmer
   
 
     
@@ -1812,6 +1841,45 @@
     </nav>
 
 </li>
+          <li class="md-nav__item">
+  <a href="#auslandsverkehr" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        AUSLANDSVERKEHR
+
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="AUSLANDSVERKEHR">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#for-country" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Länder-Datei foreign_traffic.v3def
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#for-global" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Block foreign der globalen Datei (optional)
+
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
 
         <li class="md-nav__item">
   <a href="#speed-limits-v3def" class="md-nav__link">
@@ -1926,6 +1994,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maut/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lkw-Maut
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2649,6 +2745,45 @@
     </nav>
 
 </li>
+          <li class="md-nav__item">
+  <a href="#auslandsverkehr" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        AUSLANDSVERKEHR
+
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="AUSLANDSVERKEHR">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#for-country" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Länder-Datei foreign_traffic.v3def
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#for-global" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Block foreign der globalen Datei (optional)
+
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
 
         <li class="md-nav__item">
   <a href="#speed-limits-v3def" class="md-nav__link">
@@ -2779,6 +2914,7 @@
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>Land           /def/country/&lt;land&gt;.v3def   (Blöcke traffic, emergency, police und fines)
                &lt;land&gt; = Token des Landes, z. B. germany
+Ausland        /def/country/&lt;land&gt;/foreign_traffic.v3def
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>Gespanne       /def/country/&lt;land&gt;/speed_limits.v3def
                /def/country/&lt;land&gt;/speed_limits_night.v3def
@@ -2979,7 +3115,7 @@ Kontrolle       /def/vehicle/traffic_storage_control.&lt;mod&gt;.sii
 <tr><td>disobey_resident</td><td>dasselbe, wenn die Hauptgarage des Spielers in diesem Land liegt – gilt dann statt <code>disobey</code>; ohne Zeile gilt <code>disobey</code></td></tr>
 </table>
 <h4 id="block-fines">Block fines (optional)<a class="headerlink" href="#block-fines" title="Permanent link">&para;</a></h4>
-<p>Bußgelder des Landes in EUR, für Verstöße, die Polizei oder Kontrolle feststellen. Jeder Unterblock ist optional. Fehlt ein Unterblock, gilt für Verstöße, die das Spiel selbst kennt, der Betrag des Spiels; für <code>rest</code>, <code>damaged_vehicle</code> und <code>police_stop</code> gibt es ohne Unterblock kein Bußgeld. Eine Zeile mit falschem Format steht als Fehler im Log.</p>
+<p>Bußgelder des Landes in EUR, für Verstöße, die Polizei oder Kontrolle feststellen. Jeder Unterblock ist optional. Fehlt ein Unterblock, gilt für Verstöße, die das Spiel selbst kennt, der Betrag des Spiels; für <code>rest</code>, <code>damaged_vehicle</code> und <code>police_stop</code> gibt es ohne Unterblock kein Bußgeld. Eine Zeile mit falschem Format steht als Fehler im Log. Jeder Betrag kann auch eine Spanne <code>&lt;min&gt; &lt;max&gt;</code> sein (z. B. <code>amount: 42 173</code>) – dann wird bei jedem Verstoß ein Betrag dazwischen gewürfelt.</p>
 <table class="kv">
 <tr><td>speeding</td><td>zu schnell: <code>band[]: &lt;Klasse&gt; &lt;ab km/h&gt; &lt;Betrag&gt;</code>, eine Zeile je Stufe. Klasse = <code>limit&lt;N&gt;</code> (Tempolimit bis N km/h, z. B. <code>limit50</code>), <code>city</code>, <code>rural</code>, <code>motorway</code> (Straße des Verstoßes; ohne eigene Stufen gilt <code>rural</code>) oder <code>all</code>. Es gilt die Stufe mit dem höchsten „ab", das die Überschreitung erreicht.<br><code>unit: percent</code> – „ab" in Prozent des Tempolimits statt km/h<br><code>per_kmh[]: &lt;Klasse&gt; &lt;ab&gt; &lt;Betrag&gt;</code> – zusätzlich dieser Betrag je km/h über „ab"</td></tr>
 <tr><td>red_signal</td><td><code>amount: &lt;Betrag&gt;</code> – Rotlicht</td></tr>
@@ -3006,6 +3142,28 @@ Kontrolle       /def/vehicle/traffic_storage_control.&lt;mod&gt;.sii
 </code></pre></div>
 <h4 id="ctl-plates">Kennzeichen<a class="headerlink" href="#ctl-plates" title="Permanent link">&para;</a></h4>
 <p>Kontrollfahrzeuge nutzen den Kennzeichen-Typ <code>control</code>. Ein eigener Block <code>license_plate_data</code> mit <code>type: control</code> in der <code>license_plates.sii</code> des Landes ist nur nötig, wenn die Kontrolle dort ein eigenes Schild trägt (z. B. ein Behördenkennzeichen). Er ist aufgebaut wie die anderen Blöcke der Datei.</p>
+<h3 id="auslandsverkehr">AUSLANDSVERKEHR<a class="headerlink" href="#auslandsverkehr" title="Permanent link">&para;</a></h3>
+<p>Wie viele Fahrzeuge des KI-Verkehrs ein ausländisches Kennzeichen tragen, legt jedes Land selbst fest; der Spieler hat dafür keinen Regler mehr. Polizei, Taxi usw. bleiben immer einheimisch.</p>
+<h4 id="for-country">Länder-Datei foreign_traffic.v3def<a class="headerlink" href="#for-country" title="Permanent link">&para;</a></h4>
+<p><code>/def/country/&lt;land&gt;/foreign_traffic.v3def</code> – Heimatland = das Land, in dem die Fahrzeuge unterwegs sind.</p>
+<div class="highlight"><pre><span></span><code>foreign_ratio: 0.45          Anteil auslaendischer Lkw an allen Lkw des Landes
+                             (0 = kein Auslandsverkehr, 1.0 = alle);
+                             fehlt die Zeile oder Datei: 0.40
+germany 44                   Herkunftslaender mit Anteil in Prozent, eine Zeile
+sweden 25                    je Land (Landesordner oder Spiel-Token), zusammen
+...                          100; hoechstens 24 Zeilen
+</code></pre></div>
+<h4 id="for-global">Block foreign der globalen Datei (optional)<a class="headerlink" href="#for-global" title="Permanent link">&para;</a></h4>
+<p>In <code>/def/traffic_data.v3def</code>. Ohne Block oder Zeile gelten diese Werte:</p>
+<div class="highlight"><pre><span></span><code>foreign :
+{
+truck: 1.0                   Anteil je Fahrzeugart im Verhaeltnis zum
+bus: 0.25                    foreign_ratio des Landes (1.0 = voller Wert)
+car: 0.12
+city: 0.5                    Faktor im Stadtgebiet
+trailer: 0.2                 Anteil der Auflieger mit einem anderen Kennzeichen
+}                            als die Zugmaschine
+</code></pre></div>
 <h3 id="speed-limits-v3def">TEMPO PKW MIT ANHÄNGER<a class="headerlink" href="#speed-limits-v3def" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/country/&lt;land&gt;/speed_limits.v3def
 /def/country/&lt;land&gt;/speed_limits_night.v3def   (Nachtwerte, optional)
@@ -3123,6 +3281,7 @@ road: 1.0 0.9 1.3
 temporary: 0.4
 duration: 2 8
 }
+
 # Kontrollfahrzeuge (optional) - je Spielstunde Fahrt auf der Autobahn, Faktor Stadt/Landstrasse/Autobahn, Faktor je Stunde
 # control vehicles (optional) - per game hour of driving on the motorway, factor city/rural/motorway, factor per hour
 control :
@@ -3130,6 +3289,17 @@ control :
 per_hour: 0.1
 road: 0.0 0.4 1.0
 hour: 0.2 0.2 0.2 0.2 0.3 0.6 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 0.8 0.6 0.4 0.3 0.2
+}
+
+# Auslandsverkehr (optional) - Anteil je Fahrzeugart im Verhaeltnis zum foreign_ratio des Landes, Faktor Stadt, Auflieger mit fremdem Kennzeichen
+# foreign traffic (optional) - share per vehicle type relative to the country's foreign_ratio, city factor, trailers with a different plate
+foreign :
+{
+truck: 1.0
+bus: 0.25
+car: 0.12
+city: 0.5
+trailer: 0.2
 }
 </code></pre></div>
 </details>
@@ -3197,9 +3367,10 @@ hard_shoulder :
 {
 amount: 75
 }
+# Betrag oder Spanne min max / amount or range min max
 crash :
 {
-amount: 35
+amount: 35 70
 surcharge: 0
 }
 police_stop :
@@ -3225,6 +3396,28 @@ fee_from: 60
 }
 </code></pre></div>
 </details>
+<details class="example">
+<summary>def/country/your_country/foreign_traffic.v3def</summary>
+<div class="highlight"><pre><span></span><code># Fleet &amp; Road Realism - Auslandsverkehr dieses Landes / foreign traffic of this country
+# Datei / file: /def/country/your_country/foreign_traffic.v3def
+# Siehe README, "Auslandsverkehr" / see README, "Foreign traffic"
+
+# Anteil auslaendischer Lkw an allen Lkw im Land (0 - 1.0); fehlt = 0.40
+# share of foreign trucks among all trucks in the country (0 - 1.0); missing = 0.40
+foreign_ratio: 0.45
+
+# Herkunftslaender mit Anteil in Prozent (zusammen 100), hoechstens 24 Zeilen
+# countries of origin with their share in percent (100 in total), at most 24 lines
+germany 44
+sweden 25
+norway 12
+netherlands 8
+poland 6
+lithuania 4
+iceland 1
+</code></pre></div>
+</details>
+
 <details class="example">
 <summary>def/country/your_country/speed_limits.v3def</summary>
 <div class="highlight"><pre><span></span><code># Beispiel / example: Tempo Pkw mit Anhaenger wie in Spanien / speed of cars with trailer as in Spain
@@ -3383,6 +3576,22 @@ license_plate_data : .lp.control
             </div>
           </a>
         
+        
+      
+          <a href="../maut/" class="md-footer__link md-footer__link--next" aria-label="Weiter: Lkw-Maut">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Weiter
+              </span>
+              <div class="md-ellipsis">
+                Lkw-Maut
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
         
       </nav>
     

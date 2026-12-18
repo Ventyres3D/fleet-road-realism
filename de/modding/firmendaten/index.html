@@ -728,6 +728,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/subunternehmer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Subunternehmer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/ladungssicherung/" class="md-nav__link">
         
   
@@ -1139,6 +1167,17 @@
   </a>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#1h-subunternehmer-vertrage" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        1h. Subunternehmer (Verträge)
+
+    </span>
+  </a>
+  
+</li>
+        
       
         <li class="md-nav__item">
   <a href="#2-containerfracht" class="md-nav__link">
@@ -1282,6 +1321,28 @@
 
               
             
+    <li class="md-nav__item">
+      <a href="../maut/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Lkw-Maut
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1402,6 +1463,17 @@
   </a>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#1h-subunternehmer-vertrage" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        1h. Subunternehmer (Verträge)
+
+    </span>
+  </a>
+  
+</li>
+        
       
         <li class="md-nav__item">
   <a href="#2-containerfracht" class="md-nav__link">
@@ -1685,6 +1757,22 @@ load_mix_in : { ... }        dasselbe auf der Empfängerseite
 <li>der aktive Auftrag (Navi) ist die Wahl des Spielers (Rechtsklick auf eine Auftragskachel im Hauptmenü, oder Kachel anklicken und dann "Als Nächstes anfahren"), sonst das nächste Ziel zuerst, ausser ein anderer Auftrag würde dadurch seine Lieferzeit verpassen</li>
 <li>Fahrt und Vormerkungen werden mit dem Spielstand gespeichert</li>
 </ul>
+<h2 id="1h-subunternehmer-vertrage">1h. Subunternehmer (Verträge)<a class="headerlink" href="#1h-subunternehmer-vertrage" title="Permanent link">&para;</a></h2>
+<p>Eine Firma kann Subunternehmer suchen: Der Spieler stellt eigene Auflieger, Anhänger oder Wechselbrücken bei ihr ab, die Firma belädt sie laufend mit Frachten aus ihrem Frachtmarkt (Komplett-, Teil-, Mischladung oder Tour nach load_mix_out), plant Rückfracht wie bei Auflieger-Aufträgen (1d) und entlädt zurückgebrachte Einheiten selbst.</p>
+<div class="highlight"><pre><span></span><code>subcontract: 2               hoechstens so viele Einheiten gleichzeitig im
+                             Vertrag bei dieser Firma; fehlt oder 0 = die
+                             Firma sucht keinen Subunternehmer
+contract_ratio: 0.7          Wahrscheinlichkeit je Spieltag, dass die Firma
+                             Bedarf hat (0-1); fehlt = taeglich Bedarf
+</code></pre></div>
+<ul>
+<li>Anzeige im Spiel: ab 0.8 „häufig“, ab 0.5 „regelmäßig“, darunter „selten“</li>
+<li>eine Stadt-Datei ersetzt beide Zeilen in dieser Stadt</li>
+<li>je Einheit reserviert die Firma eine Ladespur (Ladepunkte oder bewertete Spuren mit passender Länge); mehr Einheiten als freie Spuren gehen nicht</li>
+<li>ohne Bedarf zeigt die Karte die Firma nicht an; bestehende Verträge laufen weiter, die Einheit wartet dann auf passende Fracht</li>
+<li>beladen und entladen wird nur in den Öffnungszeiten (1a), die Dauer ist die Wartezeit load bzw. unload (1e)</li>
+<li>Doubles und leere Wechselbrücken-Träger kommen nicht in Verträge</li>
+</ul>
 <h2 id="2-containerfracht">2. Containerfracht<a class="headerlink" href="#2-containerfracht" title="Permanent link">&para;</a></h2>
 <p>Gleicher Ordner und gleicher Name wie die model_area-Datei der Containerfracht, nur mit .v3def, eine Datei je Containergrösse:</p>
 <div class="highlight"><pre><span></span><code>/def/vehicle/cargo/your_cargo_c/model_area_20.sii
@@ -1856,6 +1944,13 @@ tour: 10
 mixed: 10
 }
 }
+
+# Subunternehmer: hoechstens so viele eigene Auflieger/Anhaenger/Wechselbruecken gleichzeitig im Vertrag (fehlt oder 0 = kein Angebot),
+# Bedarf je Spieltag 0-1 (fehlt = taeglich)
+# Subcontractor: at most this many own trailers/drawbar trailers/swap bodies under contract at once (missing or 0 = no offer),
+# demand per game day 0-1 (missing = every day)
+subcontract: 2
+contract_ratio: 0.7
 </code></pre></div>
 </details>
 <details class="example">
@@ -1896,6 +1991,11 @@ units_out :
 default: 1-max
 cargo.cement: max
 }
+
+# Dieser Standort nimmt nur einen Subunternehmer-Auflieger und sucht seltener (ersetzt hier die Firmen-Datei)
+# This site takes only one subcontractor trailer and looks for one less often (replaces the company file here)
+subcontract: 1
+contract_ratio: 0.4
 </code></pre></div>
 </details>
 
