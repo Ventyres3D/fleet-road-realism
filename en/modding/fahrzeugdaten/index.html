@@ -3191,6 +3191,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#wall_sounds-namepath" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        wall_sounds[]: "name|path"
+
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -5650,6 +5661,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#wall_sounds-namepath" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        wall_sounds[]: "name|path"
+
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -6760,6 +6782,12 @@ the truck that has the lines is read)
 <li>the wall folds outwards up to 180 degrees, earlier up to the stop at truck, trailer, cargo or ground</li>
 <li>also for company/job trailers: the same entries in the .v3def next to the body .sii (accessory_trailer_body_data, e.g. /def/vehicle/trailer/xxxx/accessory/body.v3def). Outside the own combination (company yard) the walls are only shown closed</li>
 </ul>
+<h5 id="wall_sounds-namepath"><code>wall_sounds[]: "name|path"</code><a class="headerlink" href="#wall_sounds-namepath" title="Permanent link">&para;</a></h5>
+<p>sounds of the walls, path to a .soundref or bank#event, "-" = no sound, several equal names: one of them at random. Applies to all walls of the body: <code>lock_open</code> latch opened, <code>lock_close</code> latch locked (at the latch); <code>wall_open</code> wall folds down, <code>wall_stop</code> wall reaches the stop, <code>wall_close</code> wall folds up, <code>wall_closed</code> wall rests closed (at the handle)</p>
+<div class="highlight"><pre><span></span><code>wall_sounds[]: "lock_open|/sound/your_mod/your.bank#latch_open"
+wall_sounds[]: "wall_stop|-"
+</code></pre></div>
+<p><em>Default: /sound/lphd/dropside.bank#&lt;name&gt;</em></p>
 <h3 id="company-trailer-driver-tours">COMPANY TRAILER DRIVER TOURS<a class="headerlink" href="#company-trailer-driver-tours" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/vehicle/trailer/xxxx.v3def (next to the .sui)
 </code></pre></div>
@@ -7293,6 +7321,15 @@ wall_r_length[0]: 2.68
 # rear wall (locator wall_b_0)
 wall_b_model[0]: "/vehicle/trailer_owned/your_trailer/body/wall_b_0.pmd"
 wall_b_length[0]: 2.48
+
+# Toene der Bordwaende (ohne Eintrag: /sound/lphd/dropside.bank#&lt;name&gt;, "-" = kein Ton)
+# sounds of the walls (without entry: /sound/lphd/dropside.bank#&lt;name&gt;, "-" = no sound)
+wall_sounds[]: "lock_open|/sound/your_mod/your.bank#latch_open"
+wall_sounds[]: "lock_close|/sound/your_mod/your.bank#latch_close"
+wall_sounds[]: "wall_open|/sound/your_mod/your.bank#wall_open"
+wall_sounds[]: "wall_stop|/sound/your_mod/your.bank#wall_stop"
+wall_sounds[]: "wall_close|/sound/your_mod/your.bank#wall_close"
+wall_sounds[]: "wall_closed|/sound/your_mod/your.bank#wall_closed"
 </code></pre></div>
 </details>
 
