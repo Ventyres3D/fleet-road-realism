@@ -532,6 +532,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/werkstatt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Werkstatt und Leih-Lkw
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/garage/" class="md-nav__link">
         
   
@@ -1205,12 +1233,23 @@
   <a href="#3-land-datei-fahrerlohn" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Land-Datei (Fahrerlohn)
+        3. Land-Datei (Fahrerlohn, Werkstatt)
       
     </span>
   </a>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#3a-offnungszeiten-der-werkstatten" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        3a. Öffnungszeiten der Werkstätten
+
+    </span>
+  </a>
+  
+</li>
+        
       
         <li class="md-nav__item">
   <a href="#format" class="md-nav__link">
@@ -1501,12 +1540,23 @@
   <a href="#3-land-datei-fahrerlohn" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Land-Datei (Fahrerlohn)
+        3. Land-Datei (Fahrerlohn, Werkstatt)
       
     </span>
   </a>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#3a-offnungszeiten-der-werkstatten" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        3a. Öffnungszeiten der Werkstätten
+
+    </span>
+  </a>
+  
+</li>
+        
       
         <li class="md-nav__item">
   <a href="#format" class="md-nav__link">
@@ -1799,7 +1849,7 @@ contract_ratio: 0.7          Wahrscheinlichkeit je Spieltag, dass die Firma
 <div class="highlight"><pre><span></span><code>empty_icon: "/material/ui/cargo_icons/&lt;your_icon&gt;.mat"
 </code></pre></div>
 <p>Die .mat muss in /material/ui/cargo_icons/ liegen (wie jedes Frachtsymbol, 122 x 96 px, transparent). Sie erscheint im Frachtmarkt und in der Auftragsinfo beim Angebot "Leercontainer zurück" dieses Containers. Fehlende Datei - das Symbol der Mod für einen 20 ft / 40 ft Koffer- oder Tankcontainer wird verwendet.</p>
-<h2 id="3-land-datei-fahrerlohn">3. Land-Datei (Fahrerlohn)<a class="headerlink" href="#3-land-datei-fahrerlohn" title="Permanent link">&para;</a></h2>
+<h2 id="3-land-datei-fahrerlohn">3. Land-Datei (Fahrerlohn, Werkstatt)<a class="headerlink" href="#3-land-datei-fahrerlohn" title="Permanent link">&para;</a></h2>
 <p>Gleicher Ordner und gleicher Name wie die Land-Datei des Spiels, nur mit .v3def:</p>
 <div class="highlight"><pre><span></span><code>/def/country/your_country.sui
 -&gt; /def/country/your_country.v3def
@@ -1828,6 +1878,26 @@ allowance_travel[]: 0 0.5
 <li>fehlende Datei oder Zeile: der Wert der Mod für dieses Land gilt (lphd_land_v3def.zip enthält sie für alle Länder)</li>
 </ul>
 <p>Fahrer-Touren (Schnellaufträge) zahlen Lohn und Spesen statt des Frachtlohns. Kraftstoff zahlt der Arbeitgeber (Spiel), Abzüge für Frachtschaden oder Verspätung übernimmt der Arbeitgeber.</p>
+<h2 id="3a-offnungszeiten-der-werkstatten">3a. Öffnungszeiten der Werkstätten<a class="headerlink" href="#3a-offnungszeiten-der-werkstatten" title="Permanent link">&para;</a></h2>
+<p>In derselben Land-Datei:</p>
+<div class="highlight"><pre><span></span><code>workshop :
+{
+monday: (07.00, 18.00)
+tuesday: (07.00, 18.00)
+wednesday: (07.00, 18.00)
+thursday: (07.00, 18.00)
+friday: (07.00, 18.00)
+saturday: (08.00, 13.00)
+sunday: closed
+}
+</code></pre></div>
+<ul>
+<li>gilt für alle Werkstätten des Landes (freie Werkstätten und Händler)</li>
+<li>Format wie working_time (<a href="#1a-offnungszeiten">1a</a>): Tage, Zeitspannen (hh.mm, hh.mm), mehrere getrennt durch ;, closed = ganzen Tag geschlossen, fehlender Tag = ganzen Tag offen</li>
+<li>kein workshop-Block = die Werkstätten des Landes sind immer offen</li>
+<li>die Land-Dateien der Mod enthalten den Block (Mo–Fr 07.00–18.00, Sa 08.00–13.00, So geschlossen); wer für ein Land eine eigene Land-Datei mitliefert, schreibt den Block mit hinein</li>
+</ul>
+<p>Geschlossen: Das Werkstattsymbol auf dem Gelände ist grau, beim Hineinfahren erscheint ein Hinweis mit den Öffnungszeiten der Woche. Reparaturen laufen nur in den Öffnungszeiten; das Werkstattfenster rechnet Dauer und Fertigstellung danach.</p>
 <h2 id="format">Format<a class="headerlink" href="#format" title="Permanent link">&para;</a></h2>
 <p>schlüssel: wert</p>
 <ul>
@@ -1997,6 +2067,40 @@ cargo.cement: max
 subcontract: 1
 contract_ratio: 0.4
 </code></pre></div>
+</details>
+<details class="example">
+<summary>def/country/your_country.v3def</summary>
+<div class="highlight"><pre><span></span><code># Fleet &amp; Road Realism - Land-Datei / country file
+# Datei / file: /def/country/your_country.v3def  (neben / next to /def/country/your_country.sui)
+# Ueber jedem Eintrag steht die Beschreibung (# ...), der Eintrag selbst steht ohne #.
+# Above each entry is its description (# ...), the entry itself has no #.
+# Alle Moeglichkeiten: README_company_data.txt, Abschnitt 3 / all options: README_company_data.txt, section 3
+
+# Fahrerlohn der Fahrer-Touren (Schnellauftraege), die in diesem Land beginnen
+# Driver wage of driver tours (quick jobs) starting in this country
+driver_wage :
+{
+hourly_net_wage: 11.13
+daily_allowance: 28
+bonus_max: 25
+allowance_tier[]: 8 0.5
+allowance_travel[]: 0 0.5
+}
+
+# Oeffnungszeiten der Werkstaetten in diesem Land (Spielzeit), fehlender Tag = ganzen Tag offen, closed = geschlossen
+# Fehlt der Block, sind die Werkstaetten immer offen.
+# Repair shop opening hours in this country (game time), missing day = open all day, closed = closed all day
+# Without this block the repair shops are always open.
+workshop :
+{
+monday: (07.00, 18.00)
+tuesday: (07.00, 18.00)
+wednesday: (07.00, 18.00)
+thursday: (07.00, 18.00)
+friday: (07.00, 18.00)
+saturday: (08.00, 13.00)
+sunday: closed
+}</code></pre></div>
 </details>
 
 

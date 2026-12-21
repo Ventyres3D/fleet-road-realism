@@ -532,6 +532,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/werkstatt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repair shop and rental trucks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/garage/" class="md-nav__link">
         
   
@@ -1205,12 +1233,23 @@
   <a href="#3-country-file-driver-wage" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Country file (driver wage)
+        3. Country file (driver wage, repair shop)
       
     </span>
   </a>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#3a-repair-shop-opening-hours" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        3a. Repair shop opening hours
+
+    </span>
+  </a>
+  
+</li>
+        
       
         <li class="md-nav__item">
   <a href="#format" class="md-nav__link">
@@ -1501,12 +1540,23 @@
   <a href="#3-country-file-driver-wage" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Country file (driver wage)
+        3. Country file (driver wage, repair shop)
       
     </span>
   </a>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#3a-repair-shop-opening-hours" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        3a. Repair shop opening hours
+
+    </span>
+  </a>
+  
+</li>
+        
       
         <li class="md-nav__item">
   <a href="#format" class="md-nav__link">
@@ -1800,7 +1850,7 @@ volume: 33               inner volume in m3
 <div class="highlight"><pre><span></span><code>empty_icon: "/material/ui/cargo_icons/&lt;your_icon&gt;.mat"
 </code></pre></div>
 <p>The .mat must be in /material/ui/cargo_icons/ (like every cargo icon, 122 x 96 px, transparent). It is shown in the cargo market and the job info for the "Return container" offer of this container. Missing file - the mod icon for a 20 ft / 40 ft box or tank container is used.</p>
-<h2 id="3-country-file-driver-wage">3. Country file (driver wage)<a class="headerlink" href="#3-country-file-driver-wage" title="Permanent link">&para;</a></h2>
+<h2 id="3-country-file-driver-wage">3. Country file (driver wage, repair shop)<a class="headerlink" href="#3-country-file-driver-wage" title="Permanent link">&para;</a></h2>
 <p>Same folder and same name as the country file of the game, only with .v3def:</p>
 <div class="highlight"><pre><span></span><code>/def/country/your_country.sui
 -&gt; /def/country/your_country.v3def
@@ -1829,6 +1879,26 @@ allowance_travel[]: 0 0.5
 <li>missing file or line: the mod's value for this country is used (lphd_land_v3def.zip holds them for all countries)</li>
 </ul>
 <p>Driver tours (quick jobs) pay wage and allowance instead of the cargo pay. Fuel is paid by the employer (game), deductions for cargo damage or delay are taken over by the employer.</p>
+<h2 id="3a-repair-shop-opening-hours">3a. Repair shop opening hours<a class="headerlink" href="#3a-repair-shop-opening-hours" title="Permanent link">&para;</a></h2>
+<p>In the same country file:</p>
+<div class="highlight"><pre><span></span><code>workshop :
+{
+monday: (07.00, 18.00)
+tuesday: (07.00, 18.00)
+wednesday: (07.00, 18.00)
+thursday: (07.00, 18.00)
+friday: (07.00, 18.00)
+saturday: (08.00, 13.00)
+sunday: closed
+}
+</code></pre></div>
+<ul>
+<li>applies to all repair shops of the country (independent and dealers)</li>
+<li>format as working_time (<a href="#1a-working-hours">1a</a>): days, time spans (hh.mm, hh.mm), several separated by ;, closed = closed all day, a missing day = open all day</li>
+<li>no workshop block = the repair shops of the country are always open</li>
+<li>the mod's country files contain the block (Mon–Fri 07.00–18.00, Sat 08.00–13.00, Sun closed); if you ship your own country file for a country, put the block in it</li>
+</ul>
+<p>Closed: the repair shop icon on the premises is grey, driving in shows a notice with the opening hours of the week. Repairs only progress during the opening hours; the repair shop window calculates duration and completion accordingly.</p>
 <h2 id="format">Format<a class="headerlink" href="#format" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code>key: value
 </code></pre></div>
@@ -1999,6 +2069,40 @@ cargo.cement: max
 subcontract: 1
 contract_ratio: 0.4
 </code></pre></div>
+</details>
+<details class="example">
+<summary>def/country/your_country.v3def</summary>
+<div class="highlight"><pre><span></span><code># Fleet &amp; Road Realism - Land-Datei / country file
+# Datei / file: /def/country/your_country.v3def  (neben / next to /def/country/your_country.sui)
+# Ueber jedem Eintrag steht die Beschreibung (# ...), der Eintrag selbst steht ohne #.
+# Above each entry is its description (# ...), the entry itself has no #.
+# Alle Moeglichkeiten: README_company_data.txt, Abschnitt 3 / all options: README_company_data.txt, section 3
+
+# Fahrerlohn der Fahrer-Touren (Schnellauftraege), die in diesem Land beginnen
+# Driver wage of driver tours (quick jobs) starting in this country
+driver_wage :
+{
+hourly_net_wage: 11.13
+daily_allowance: 28
+bonus_max: 25
+allowance_tier[]: 8 0.5
+allowance_travel[]: 0 0.5
+}
+
+# Oeffnungszeiten der Werkstaetten in diesem Land (Spielzeit), fehlender Tag = ganzen Tag offen, closed = geschlossen
+# Fehlt der Block, sind die Werkstaetten immer offen.
+# Repair shop opening hours in this country (game time), missing day = open all day, closed = closed all day
+# Without this block the repair shops are always open.
+workshop :
+{
+monday: (07.00, 18.00)
+tuesday: (07.00, 18.00)
+wednesday: (07.00, 18.00)
+thursday: (07.00, 18.00)
+friday: (07.00, 18.00)
+saturday: (08.00, 13.00)
+sunday: closed
+}</code></pre></div>
 </details>
 
 

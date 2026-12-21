@@ -532,6 +532,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/werkstatt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Werkstatt und Leih-Lkw
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/garage/" class="md-nav__link">
         
   
@@ -3285,6 +3313,17 @@
   
 </li>
       
+        
+          <li class="md-nav__item">
+  <a href="#leih-lkw-der-werkstatten" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Leih-Lkw der Werkstätten
+
+    </span>
+  </a>
+  
+</li>
         <li class="md-nav__item">
   <a href="#beispieldateien" class="md-nav__link">
     <span class="md-ellipsis">
@@ -5755,6 +5794,17 @@
   
 </li>
       
+        
+          <li class="md-nav__item">
+  <a href="#leih-lkw-der-werkstatten" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Leih-Lkw der Werkstätten
+
+    </span>
+  </a>
+  
+</li>
         <li class="md-nav__item">
   <a href="#beispieldateien" class="md-nav__link">
     <span class="md-ellipsis">
@@ -6891,6 +6941,24 @@ wall_sounds[]: "wall_stop|-"
 <tr><td>Kosovo (eigene Zulassung)</td><td>Strassensteuer 90 EUR + Umweltsteuer 30 EUR für 365 Tage mit der Zulassung (Lkw und Anhänger, pauschal, ohne Fahrzeugwerte); Verlängerung 170 EUR (inkl. 50 EUR Verwaltung); keine Erstattung</td></tr>
 </table>
 
+<h2 id="leih-lkw-der-werkstatten">Leih-Lkw der Werkstätten<a class="headerlink" href="#leih-lkw-der-werkstatten" title="Permanent link">&para;</a></h2>
+<p>Leih-Lkw sind eine eigene Konfigurationsart: fertige Lkw-Konfigurationen (.sii) wie die Händler-Konfigurationen unter /def/vehicle/truck_dealer, keine .v3def.</p>
+<div class="highlight"><pre><span></span><code>/def/vehicle/truck_workshop/&lt;marke&gt;/&lt;name&gt;.sii
+    Werkstätten auf dem Festland
+/def/vehicle/truck_workshop_uk/&lt;marke&gt;/&lt;name&gt;.sii
+    Werkstätten in Großbritannien und Irland (Rechtslenker)
+</code></pre></div>
+<ul>
+<li>&lt;marke&gt; = Marken-Token des Händlers (daf, iveco, man, mercedes, renault, scania, volvo; Mod-Marken mit ihrem eigenen Token)</li>
+<li>Händler-Werkstatt: nur Lkw aus dem Ordner ihrer Marke; gibt es den Ordner nicht, und an freien Werkstätten: zufällig aus allen Marken</li>
+<li>jede .sii im Ordner ist eine Konfiguration; welche ein Stellplatz bekommt, ist je Stellplatz fest gewürfelt</li>
+<li>weitere Dateien ergänzen die Auswahl, gleicher Ordner und Dateiname ersetzt eine mitgelieferte Konfiguration</li>
+<li>Inhalt: eine vehicle-Einheit mit ihren Zubehör-Einheiten wie in truck_dealer (Chassis, Kabine, Motor, Getriebe, Lackierung, Räder, Anbauteile); Lackierung frei – jede paint_job-Definition des Lkw, auch eine eigene</li>
+<li>Kennzeichen (Land der Werkstatt), Kilometerstand (20.000–150.000 km), voller Tank und keine Schäden setzt die DLL bei der Übergabe – diese Werte nicht in die Datei schreiben</li>
+<li>Konfigurationen für Mod-Lkw verweisen auf Dateien dieses Lkw-Mods – nur zusammen mit ihm ausliefern</li>
+<li>die Mod liefert je Marke drei Konfigurationen mit der Lackierung einer ausgedachten Vermietung (StandBy Truck Rental) mit</li>
+</ul>
+<p>Wie Leih-Lkw im Spiel ablaufen: <a href="../../spieler/anleitungen/werkstatt/">Werkstatt und Leih-Lkw</a>.</p>
 <h2 id="beispieldateien">Beispieldateien<a class="headerlink" href="#beispieldateien" title="Permanent link">&para;</a></h2>
 <p>Alle Beispiele zum Herunterladen: <a href="../../downloads/resources_vehicle_data.zip">resources_vehicle_data.zip</a></p>
 <details class="example">
@@ -8172,6 +8240,176 @@ bed_head: a
 # material of the windshield in the interior model (curvature for dirt and drops)
 windshield_material[]: "/vehicle/truck/your_truck/interior/glass.mat"
 </code></pre></div>
+</details>
+<details class="example">
+<summary>def/vehicle/truck_workshop/daf/your_rental_truck.sii</summary>
+<div class="highlight"><pre><span></span><code>SiiNunit
+{
+vehicle: .desktop.truck
+{
+	accessories[]: .data
+	accessories[]: .chassis
+	accessories[]: .cabin
+	accessories[]: .interior
+	accessories[]: .engine
+	accessories[]: .transmission
+	accessories[]: .headlight
+	accessories[]: .paintjob
+	accessories[]: .ftire
+	accessories[]: .fdisc
+	accessories[]: .fhub
+	accessories[]: .fnuts
+	accessories[]: .rtire
+	accessories[]: .rdisc
+	accessories[]: .rhub
+	accessories[]: .rnuts
+	accessories[]: .badge
+	accessories[]: .cab_door
+	accessories[]: .codrv_seat
+	accessories[]: .doorhndl
+	accessories[]: .doorstep
+	accessories[]: .exhaust_m
+	accessories[]: .f_bumper
+	accessories[]: .f_fender_chs
+	accessories[]: .f_intake_cab
+	accessories[]: .f_intake_chs
+	accessories[]: .f_light_chs
+	accessories[]: .f_logo
+	accessories[]: .f_mirror
+	accessories[]: .mirror
+	accessories[]: .r_fender
+	accessories[]: .r_light
+	accessories[]: .r_mudflap
+	accessories[]: .s_mirror
+	accessories[]: .sideskirt
+	accessories[]: .steering_w
+	accessories[]: .tank
+	accessories[]: .trlr_cables
+}
+
+vehicle_accessory : .data {
+	data_path: "/def/vehicle/truck/daf.2021/data.sii"
+}
+vehicle_accessory : .chassis {
+	data_path: "/def/vehicle/truck/daf.2021/chassis/4x2s_xf.sii"
+}
+vehicle_accessory : .cabin {
+	data_path: "/def/vehicle/truck/daf.2021/cabin/xf.sii"
+}
+vehicle_accessory : .interior {
+	data_path: "/def/vehicle/truck/daf.2021/interior/xf_hexagon.sii"
+}
+vehicle_accessory : .engine {
+	data_path: "/def/vehicle/truck/daf.2021/engine/mx11_270.sii"
+}
+vehicle_accessory : .transmission {
+	data_path: "/def/vehicle/truck/daf.2021/transmission/zf_12tx2420td.sii"
+}
+vehicle_accessory : .headlight {
+	data_path: "/def/vehicle/truck/daf.2021/head_light/led.sii"
+}
+vehicle_paint_job_accessory : .paintjob {
+	data_path: "/def/vehicle/truck/daf.2021/paint_job/standby_xf.sii"
+}
+vehicle_wheel_accessory : .ftire {
+	offset: 0
+	data_path: "/def/vehicle/f_tire/1.sii"
+}
+vehicle_wheel_accessory : .fdisc {
+	offset: 0
+	data_path: "/def/vehicle/f_disc/front_disc_02_matt_gray.sii"
+}
+vehicle_wheel_accessory : .fhub {
+	offset: 0
+	data_path: "/def/vehicle/f_hub/front_hub_01.sii"
+}
+vehicle_wheel_accessory : .fnuts {
+	offset: 0
+	data_path: "/def/vehicle/f_nuts/front_nuts_01_steel.sii"
+}
+vehicle_wheel_accessory : .rtire {
+	offset: 0
+	data_path: "/def/vehicle/r_tire/1.sii"
+}
+vehicle_wheel_accessory : .rdisc {
+	offset: 0
+	data_path: "/def/vehicle/r_disc/rear_disc_01_matt_gray.sii"
+}
+vehicle_wheel_accessory : .rhub {
+	offset: 0
+	data_path: "/def/vehicle/r_hub/rear_hub_01.sii"
+}
+vehicle_wheel_accessory : .rnuts {
+	offset: 0
+	data_path: "/def/vehicle/r_nuts/rear_nuts_01_steel.sii"
+}
+vehicle_addon_accessory : .badge {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/badge/badge_370.sii"
+}
+vehicle_addon_accessory : .cab_door {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/cab_door/std_hex_xf.sii"
+}
+vehicle_addon_accessory : .codrv_seat {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/codrv_seat/std_hex_xf.sii"
+}
+vehicle_addon_accessory : .doorhndl {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/doorhndl/plastic.sii"
+}
+vehicle_addon_accessory : .doorstep {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/doorstep/plastic.sii"
+}
+vehicle_addon_accessory : .exhaust_m {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/exhaust_m/std_down.sii"
+}
+vehicle_addon_accessory : .f_bumper {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/f_bumper/paint_xf.sii"
+}
+vehicle_addon_accessory : .f_fender_chs {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/f_fender_chs/paint.sii"
+}
+vehicle_addon_accessory : .f_intake_cab {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/f_intake_cab/paint_xf.sii"
+}
+vehicle_addon_accessory : .f_intake_chs {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/f_intake_chs/paint.sii"
+}
+vehicle_addon_accessory : .f_light_chs {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/f_light_chs/stock.sii"
+}
+vehicle_addon_accessory : .f_logo {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/f_logo/stock.sii"
+}
+vehicle_addon_accessory : .f_mirror {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/f_mirror/plastic.sii"
+}
+vehicle_addon_accessory : .mirror {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/mirror/plastic.sii"
+}
+vehicle_addon_accessory : .r_fender {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/r_fender/plastic.sii"
+}
+vehicle_addon_accessory : .r_light {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/r_light/led_plastic.sii"
+}
+vehicle_addon_accessory : .r_mudflap {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/r_mudflap/stock.sii"
+}
+vehicle_addon_accessory : .s_mirror {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/s_mirror/plastic.sii"
+}
+vehicle_addon_accessory : .sideskirt {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/sideskirt/empty_4x2s_xf.sii"
+}
+vehicle_addon_accessory : .steering_w {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/steering_w/standard.sii"
+}
+vehicle_addon_accessory : .tank {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/tank/4x2s_430.sii"
+}
+vehicle_addon_accessory : .trlr_cables {
+	data_path: "/def/vehicle/truck/daf.2021/accessory/trlr_cables/stock_xf.sii"
+}
+}</code></pre></div>
 </details>
 
 
