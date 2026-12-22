@@ -6212,8 +6212,8 @@ Sattelauflieger          (kein type = semitrailer)
 <p><em>Standard: Teilladungen nach den Fracht- und Firmendaten</em></p>
 <h4 id="chassis-auflieger-mehrteilig">MEHRTEILIGE AUFLIEGER<a class="headerlink" href="#chassis-auflieger-mehrteilig" title="Permanent link">&para;</a></h4>
 <h5 id="loading-own-next-prev"><code>loading: own | next | prev</code><a class="headerlink" href="#loading-own-next-prev" title="Permanent link">&para;</a></h5>
-<p>Mit der Option "Eigene Doubles beim Beladen trennen" wird die Kette eines Aufliegers auf mehrere Ladespuren der Firma verteilt: von hinten bekommt jeder Teil eine eigene Spur und wird dort abgekuppelt (Taste zum Abkuppeln), der vordere Teil bleibt am Lkw und wird auf der Spur des Spiels beladen. Nach dem Beladen werden die Teile wieder zusammengekuppelt; die Tour beginnt, wenn die Kette vollständig ist. Beim Entladen wird die Kette nur getrennt, wenn im Abgabefenster des Aufliegers die schwierigste Wahl (meiste XP) genommen wird.</p>
-<p>Das gilt für eigene Auflieger und für Firmen-(Auftrags-)Auflieger gleichermassen. Es passiert nur, wenn Fracht be- oder entladen wird: einfaches Abstellen mit der Taste zum Abkuppeln (z. B. an einer Werkstatt oder einem Aufliegerhof) hält die Kette immer zusammen.</p>
+<p>Beim Beladen wird die Kette eines eigenen Doubles auf mehrere Ladespuren der Firma verteilt: von hinten bekommt jeder Teil eine eigene Spur und wird dort abgekuppelt (Taste zum Abkuppeln), der vordere Teil bleibt am Lkw und wird auf der Spur des Spiels beladen. Nach dem Beladen werden die Teile wieder zusammengekuppelt; die Tour beginnt, wenn die Kette vollständig ist. Beim Entladen wird die Kette nur getrennt, wenn im Abgabefenster des Aufliegers die schwierigste Wahl (meiste XP) genommen wird.</p>
+<p>Das gilt für eigene Auflieger und im Fahrermodus für den Zug des Arbeitgebers; bei Frachtaufträgen mit gestelltem Auflieger bleibt der Zug zusammen. Es passiert nur, wenn Fracht be- oder entladen wird: einfaches Abstellen mit der Taste zum Abkuppeln (z. B. an einer Werkstatt oder einem Aufliegerhof) hält die Kette immer zusammen.</p>
 <div class="highlight"><pre><span></span><code>Welche Glieder zusammengehören, legt "loading" in der v3def jedes Chassis der
 Kette fest:
   own   das Glied ist eine eigene Ladeeinheit
@@ -6242,7 +6242,7 @@ Standard: keiner (die Kette wird nie getrennt)
 <p><em>Standard: true</em></p>
 <h5 id="cable-prev-next-both-none"><code>cable: prev | next | both | none</code><a class="headerlink" href="#cable-prev-next-both-none" title="Permanent link">&para;</a></h5>
 <p>wer den Kabelstrang beim Trennen behält: prev, next, both oder none</p>
-<p>Wird die Kette eines eigenen Doubles getrennt (Option "Eigene Doubles beim Beladen trennen", oder ein Teil mit der Taste zum Abkuppeln abgekuppelt), hat das Spiel selbst keine Regel für den Kabelstrang zwischen den beiden Teilen. Die Chassis-.v3def entscheidet:</p>
+<p>Wird die Kette eines eigenen Doubles getrennt (beim Be- oder Entladen oder unterwegs mit der Taste zum Abkuppeln), hat das Spiel selbst keine Regel für den Kabelstrang zwischen den beiden Teilen. Die Chassis-.v3def entscheidet:</p>
 <table class="kv">
 <tr><td><code>cable: prev</code></td><td>dieser Teil behält den Strang zum Teil davor</td></tr>
 <tr><td><code>cable: next</code></td><td>dieser Teil behält den Strang zum Teil dahinter</td></tr>
@@ -7534,8 +7534,8 @@ registration: own
 
 
 # ---------------------------------------------------------------------------
-# Eigene Doubles beim Beladen trennen (Option "Eigene Doubles beim Beladen
-# trennen"): welche Glieder der Kette zusammengehoeren
+# Eigene Doubles beim Beladen trennen: welche Glieder der Kette
+# zusammengehoeren
 #   own  = dieses Glied ist eine eigene Ladeeinheit (bekommt eine eigene Spur)
 #   next = bleibt beim Glied dahinter (z. B. bleibt ein Dolly unter dem
 #          hinteren Sattelauflieger)
@@ -7543,7 +7543,7 @@ registration: own
 # Jedes Chassis der Kette braucht diese Zeile; fehlt eine, wird die Kette nie
 # getrennt. Ein einzelner Auflieger mit dieser Zeile wird normal beladen. Siehe
 # README, Schluessel "loading".
-# Splitting own doubles when loading (option "Split own doubles when loading"): which links of the chain belong together
+# Splitting own doubles when loading: which links of the chain belong together
 #   own  = this link is a loading unit of its own (gets a lane of its own)
 #   next = stays with the link behind it (e.g. a converter dolly stays under
 #          the rear semi-trailer)

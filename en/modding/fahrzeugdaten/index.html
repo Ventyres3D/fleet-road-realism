@@ -6225,8 +6225,8 @@ semi-trailer             (no type = semitrailer)
 <p><em>Default: part loads by the cargo and company data</em></p>
 <h4 id="trailer-chassis-mehrteilig">MULTI-PART TRAILERS<a class="headerlink" href="#trailer-chassis-mehrteilig" title="Permanent link">&para;</a></h4>
 <h5 id="loading-own-next-prev"><code>loading: own | next | prev</code><a class="headerlink" href="#loading-own-next-prev" title="Permanent link">&para;</a></h5>
-<p>With the option "Split own doubles when loading" the chain of a trailer is spread over several loading lanes of the company: from the rear, every part gets a lane of its own and is detached there (key for detaching), the front part stays on the truck and is loaded on the lane of the game. After loading, the parts are coupled back together; the tour starts when the chain is complete. When unloading, the chain is only split if the hardest choice (most XP) is taken in the trailer delivery window.</p>
-<p>This works for own trailers and for company (job) trailers alike. It is only done when cargo is loaded or unloaded: simply dropping the trailer with the key for detaching (e.g. at a workshop or a trailer hub) always keeps the chain together.</p>
+<p>When loading, the chain of an own double is spread over several loading lanes of the company: from the rear, every part gets a lane of its own and is detached there (key for detaching), the front part stays on the truck and is loaded on the lane of the game. After loading, the parts are coupled back together; the tour starts when the chain is complete. When unloading, the chain is only split if the hardest choice (most XP) is taken in the trailer delivery window.</p>
+<p>This applies to own trailers and, in driver mode, to the employer's combination; with freight jobs and a provided trailer the combination stays together. It is only done when cargo is loaded or unloaded: simply dropping the trailer with the key for detaching (e.g. at a workshop or a trailer hub) always keeps the chain together.</p>
 <div class="highlight"><pre><span></span><code>Which links belong together is set with "loading" in the v3def of every chassis
 of the chain:
   own   the link is a loading unit of its own
@@ -6259,7 +6259,7 @@ Default:  none (the chain is never split)
 <p><em>Default: true</em></p>
 <h5 id="cable-prev-next-both-none"><code>cable: prev | next | both | none</code><a class="headerlink" href="#cable-prev-next-both-none" title="Permanent link">&para;</a></h5>
 <p>who keeps the cable strand when split: prev, next, both or none</p>
-<p>When the chain of an own double is split (option "Split own doubles when loading", or a part detached with the key for detaching), the game itself has no rule for the cable strand between the two parts. The chassis .v3def decides:</p>
+<p>When the chain of an own double is split (when loading or unloading, or on the road with the key for detaching), the game itself has no rule for the cable strand between the two parts. The chassis .v3def decides:</p>
 <table class="kv">
 <tr><td><code>cable: prev</code></td><td>this part keeps the strand to the part in front of it</td></tr>
 <tr><td><code>cable: next</code></td><td>this part keeps the strand to the part behind it</td></tr>
@@ -7560,8 +7560,8 @@ registration: own
 
 
 # ---------------------------------------------------------------------------
-# Eigene Doubles beim Beladen trennen (Option "Eigene Doubles beim Beladen
-# trennen"): welche Glieder der Kette zusammengehoeren
+# Eigene Doubles beim Beladen trennen: welche Glieder der Kette
+# zusammengehoeren
 #   own  = dieses Glied ist eine eigene Ladeeinheit (bekommt eine eigene Spur)
 #   next = bleibt beim Glied dahinter (z. B. bleibt ein Dolly unter dem
 #          hinteren Sattelauflieger)
@@ -7569,7 +7569,7 @@ registration: own
 # Jedes Chassis der Kette braucht diese Zeile; fehlt eine, wird die Kette nie
 # getrennt. Ein einzelner Auflieger mit dieser Zeile wird normal beladen. Siehe
 # README, Schluessel "loading".
-# Splitting own doubles when loading (option "Split own doubles when loading"): which links of the chain belong together
+# Splitting own doubles when loading: which links of the chain belong together
 #   own  = this link is a loading unit of its own (gets a lane of its own)
 #   next = stays with the link behind it (e.g. a converter dolly stays under
 #          the rear semi-trailer)

@@ -1414,7 +1414,8 @@
 <li>Das Werkstattfenster zeigt über dem Gesamtpreis <em>Dauer der Reparatur</em> und <em>Fertigstellung bis</em> – gerechnet in den Öffnungszeiten.</li>
 <li>Auflieger-Zeilen gibt es nur mit angekuppeltem Auflieger.</li>
 <li><em>Bestätigen</em> bezahlt und erteilt den Auftrag. Das Fenster <em>Vielen Dank für Ihren Auftrag!</em> zeigt die Arbeiten, Dauer, Fertigstellung und Kosten (mit Vollkasko den Anteil der Versicherung). <em>OK</em> schließt das Menü.</li>
-<li>Auflieger komplett restaurieren: im Werkstattfenster auswählen, dauert 5 Werktage.</li>
+<li>Komplett restaurieren – Lkw oder Auflieger: im Werkstattfenster auswählen, dauert 5 Werktage.</li>
+<li>Fahrermodus: Den Lkw deines Arbeitgebers repariert die Werkstatt sofort und für dich kostenlos.</li>
 </ul>
 <p>Dauer je Zeile, mindestens 30 Minuten:</p>
 <table>
@@ -1470,19 +1471,23 @@
 </table>
 <h2 id="auflieger-anhanger-und-wechselbrucken">Auflieger, Anhänger und Wechselbrücken<a class="headerlink" href="#auflieger-anhanger-und-wechselbrucken" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Nach dem Bestätigen: <em>Reparatur bezahlt – Auflieger auf dem Werkstattgelände abkuppeln</em>. Abkuppeln auf dem Gelände startet die Arbeit (<em>Auflieger in der Werkstatt – Fertigstellung bis …</em>); außerhalb erinnert die HUD daran.</li>
+<li>Nach dem Bestätigen: <em>Reparatur bezahlt – Auflieger auf dem Werkstattgelände abkuppeln</em>. Abkuppeln auf dem Gelände startet die Arbeit (<em>Auflieger in der Werkstatt – Fertigstellung bis …</em>); außerhalb erinnert die HUD daran. Ist auch dein Lkw bestellt: siehe <a href="#lkw-reparieren">Lkw reparieren</a>.</li>
 <li>In der Werkstatt ist die Einheit gesperrt: nicht ankuppeln, nicht verwenden, nicht verwerfen. Auflieger-Manager: roter Punkt <em>In der Werkstatt</em>, in der Spalte Garage die Stadt der Werkstatt. Karte: rotes Symbol mit Schraubenschlüssel.</li>
 <li>Fertig: <em>Reparatur abgeschlossen – Auflieger abholbereit</em>, Punkt türkis, Kartensymbol grün. Abgeholt wird vor Ort durch Ankuppeln.</li>
 <li>Mit Ladung: Geladene Aufträge bleiben beim Auflieger und ruhen, die Frist läuft weiter. Ladung, Lage und Gurte bleiben, wie sie sind. Vorgemerkte, noch nicht geladene Aufträge dieser Einheit werden verworfen. Nach dem Ankuppeln geht es weiter.</li>
 <li>Während der Reparatur fährst du mit dem Lkw andere Aufträge, auch mit Auftragsaufliegern.</li>
-<li>Doubles und HCT gehen nur als Ganzes in die Werkstatt; der Zug bleibt zusammen.</li>
+<li>Doubles und HCT gehen nur als Ganzes in die Werkstatt; der Zug bleibt zusammen. Ist er getrennt, nimmt die Werkstatt keinen der Trailer an – den Lkw allein schon.</li>
 <li>Wechselbrücken: Eine bestellte Brücke auf dem Gelände absetzen – die Uhr läuft ab dem Absetzen. Ein bestellter Anhänger wird abgekuppelt; eine Brücke darauf geht mit. Komplettfracht über beide Brücken: Die Arbeit beginnt, wenn beide auf dem Gelände stehen.</li>
 </ul>
 <h2 id="lkw-reparieren">Lkw reparieren – Wechsel in den Leih-Lkw<a class="headerlink" href="#lkw-reparieren" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Eine Lkw-Reparatur dauert immer, dafür gibt es den Leih-Lkw. An jeder Werkstatt stehen ein oder zwei Leih-Lkw auf den Lkw-Stellplätzen, ohne eigene Stellplätze auf dem nächsten Parkplatz in der Nähe. Händler verleihen Lkw ihrer Marke, freie Werkstätten Lkw aller Marken. Mit dem Bezahlen ist einer für dich reserviert.</li>
-<li>Nach dem Bestätigen: <em>Reparatur bezahlt – Lkw auf dem Werkstattgelände abstellen (Feststellbremse, Motor und Zündung aus)</em>.</li>
-<li>Der Zug bleibt gekuppelt stehen. Auflieger, Anhänger und Wechselbrücken daran gelten mit als in der Werkstatt, ihre Aufträge warten, die Frist läuft. Der Leih-Lkw fährt solo.</li>
+<li>Eine Lkw-Reparatur dauert immer, dafür gibt es den Leih-Lkw. An jeder Werkstatt stehen ein oder zwei Leih-Lkw auf den Lkw-Stellplätzen, ohne eigene Stellplätze auf dem nächsten Parkplatz in der Nähe. Ist kein Platz frei, kommt der Leih-Lkw neben deinen abgestellten Lkw. Händler verleihen Lkw ihrer Marke, freie Werkstätten Lkw aller Marken. Mit dem Bezahlen ist einer für dich reserviert.</li>
+<li>Lkw ohne Auflieger: <em>Reparatur bezahlt – Lkw auf dem Werkstattgelände abstellen (Feststellbremse, Motor und Zündung aus)</em>. Danach folgt der Wechsel in den Leih-Lkw.</li>
+<li>Nur der Lkw bestellt, Auflieger oder Anhänger angekuppelt: Nach der Auftragsbestätigung erscheint ein zweites Fenster – <em>Für die Reparatur zuerst die noch angekuppelten Einheiten abstellen, dann den Lkw.</em> Solange noch etwas am Lkw hängt, gibt es keinen Wechsel.</li>
+<li>Lkw und alles Angekuppelte bestellt: Der Zug bleibt gekuppelt – <em>Reparatur bezahlt – den ganzen Zug auf dem Werkstattgelände abstellen (Feststellbremse, Motor und Zündung aus)</em>. Aufträge, Ladung und Sicherung bleiben, wie sie sind; die Aufträge ruhen, die Frist läuft weiter. Der Zug ist fertig, wenn die letzte Einheit fertig ist.</li>
+<li>Bestellte Einheiten kannst du auch vorher einzeln auf dem Gelände abstellen – ihre Reparatur beginnt dann sofort.</li>
+<li>Eine Wechselbrücke darf auch ohne eigenen Auftrag auf dem Lkw oder dem Anhänger bleiben. Sie gilt so lange als in der Werkstatt (roter Punkt), ihre Aufträge ruhen.</li>
+<li>Fahrunfähiger Lkw: Feststellbremse ziehen genügt, er bleibt dort stehen und wird repariert.</li>
 <li>Wechsel mit einer Außenkamera: Die Kamera springt direkt auf den Leih-Lkw, die Ansicht bleibt dieselbe.</li>
 <li>Wechsel mit der Innenkamera: Du steigst aus, gehst zu Fuß zum Leih-Lkw und steigst ein. Bis dahin ist kein Kamerawechsel möglich.</li>
 <li>Ab dem Wechsel läuft die Reparaturzeit (<em>Lkw in der Werkstatt – Fertigstellung bis …</em>).</li>
@@ -1503,9 +1508,11 @@
 <ul>
 <li>Im Lkw-Manager hat der Leih-Lkw statt <em>Aufrüsten</em> die Schaltfläche <em>Zurückbringen</em> – grau, bis dein Lkw fertig ist. Ein Klick setzt das Navi zur Werkstatt des Leih-Lkw (<em>Navi zur Werkstatt: …</em>), setzt dich in den Leih-Lkw, falls du einen anderen fährst, und bringt dich zurück ins Spiel.</li>
 <li>Auf dem Gelände: <em>Reparatur fertig – Leih-Lkw auf dem Werkstattgelände abstellen (Feststellbremse, Motor und Zündung aus)</em>. Danach der Wechsel in deinen Lkw, mit Außenkamera direkt, mit Innenkamera zu Fuß.</li>
+<li>Hängt noch etwas am Leih-Lkw, zuerst abstellen: <em>Für die Rückgabe zuerst die noch angekuppelten Einheiten abstellen, dann den Leih-Lkw.</em></li>
+<li>Stand der ganze Zug in der Werkstatt, geht die Rückgabe erst, wenn alle Einheiten fertig sind. Dein Zug hängt danach wieder komplett an deinem Lkw, die Aufträge laufen weiter.</li>
 <li>Dein Lkw kommt auf seinen Garagenplatz zurück (<em>Leih-Lkw zurückgegeben – eigener Lkw übernommen</em>), der Leih-Lkw bleibt auf dem Gelände stehen.</li>
 <li>Zurückgeben kannst du jederzeit, auch wenn die Werkstatt geschlossen hat.</li>
-<li>Miete: Während der Reparatur und bis 23:59 am Tag der Fertigstellung kostenlos. Ab 0:00 des Folgetags 300 € je angefangenem Tag. Nur Tagesmiete – Schäden, Kilometer und Tank werden nicht berechnet.</li>
+<li>Miete: Während der Reparatur und bis 23:59 am Tag der Fertigstellung kostenlos. Ab 0:00 des Folgetags zählt jeder angefangene Tag – je länger, desto günstiger: Tagespreis 300 €, Wochenpreis (7 Tage) 1.750 €, Monatspreis (30 Tage) 6.000 €. Berechnet wird automatisch die günstigste Kombination. Schäden, Kilometer und Tank werden nicht berechnet.</li>
 <li>Die Rechnung <em>Rechnung Leih-Lkw</em> kommt einen Tag nach der Rückgabe per E-Mail, der Betrag wird vom Konto abgebucht. Ohne Miete keine Rechnung.</li>
 </ul>
 
