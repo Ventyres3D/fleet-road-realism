@@ -718,6 +718,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/kuehlauflieger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reefer trailers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/frachtmarkt/" class="md-nav__link">
         
   
@@ -7028,6 +7056,9 @@ wall_sounds[]: "wall_stop|-"
 <p><em>Default: /sound/lphd/dropside.bank#&lt;name&gt;</em></p>
 <h4 id="body-reefer">REEFER UNIT<a class="headerlink" href="#body-reefer" title="Permanent link">&para;</a></h4>
 <p>Every body with <code>body_type: refrigerated</code> has a reefer unit that the player switches on and off. Without entries the default values apply. Also for company and job trailers: the same entries in the .v3def next to the body .sii.</p>
+<p><strong>Trailers with their own reefer sound:</strong> If the trailer has an engine accessory (accessory_engine_data) with a sound for <code>engine</code>, only that sound is heard. The plugin then plays none of its own. This is how it recognises it:</p>
+<div class="highlight"><pre><span></span><code>sounds[]: "engine|/def/vehicle/trailer_owned/your_reefer.soundref"
+</code></pre></div>
 <h5 id="reefer-tank"><code>reefer_tank: &lt;litres&gt;</code><a class="headerlink" href="#reefer-tank" title="Permanent link">&para;</a></h5>
 <p>diesel tank of the reefer unit, 1 to 5000</p>
 <div class="highlight"><pre><span></span><code>reefer_tank: 240
@@ -7049,7 +7080,7 @@ wall_sounds[]: "wall_stop|-"
 </code></pre></div>
 <p><em>Default: 2</em></p>
 <h5 id="reefer-position"><code>reefer_position: x y z</code><a class="headerlink" href="#reefer-position" title="Permanent link">&para;</a></h5>
-<p>position of the reefer unit in the body model in metres, the sound comes from there: x to the right, y up, z to the rear. If the trailer already has a reefer sound of its own, the plugin plays none</p>
+<p>position of the reefer unit in the body model in metres, the sound comes from there: x to the right, y up, z to the rear</p>
 <div class="highlight"><pre><span></span><code>reefer_position: 0 2.8 -0.5
 </code></pre></div>
 <p><em>Default: centre of the front wall, 1.2 m below the roof; centre-axle trailers with a fixed body: on the left below the body in front of the axle</em></p>

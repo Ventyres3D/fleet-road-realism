@@ -718,6 +718,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/kuehlauflieger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kühlauflieger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/frachtmarkt/" class="md-nav__link">
         
   
@@ -7002,6 +7030,9 @@ wall_sounds[]: "wall_stop|-"
 <p><em>Standard: /sound/lphd/dropside.bank#&lt;name&gt;</em></p>
 <h4 id="body-reefer">KÜHLAGGREGAT<a class="headerlink" href="#body-reefer" title="Permanent link">&para;</a></h4>
 <p>Jeder Aufbau mit <code>body_type: refrigerated</code> hat ein Kühlaggregat, das der Spieler ein- und ausschaltet. Ohne Einträge gelten die Standardwerte. Auch für Firmen- und Auftragsauflieger: dieselben Einträge in der .v3def neben der Aufbau-.sii.</p>
+<p><strong>Auflieger mit eigenem Kühlergeräusch:</strong> Hat der Auflieger ein Motor-Zubehör (accessory_engine_data) mit einem Ton für <code>engine</code>, hört man nur diesen Ton. Das Plugin spielt dann keinen eigenen. Daran erkennt es ihn:</p>
+<div class="highlight"><pre><span></span><code>sounds[]: "engine|/def/vehicle/trailer_owned/your_reefer.soundref"
+</code></pre></div>
 <h5 id="reefer-tank"><code>reefer_tank: &lt;Liter&gt;</code><a class="headerlink" href="#reefer-tank" title="Permanent link">&para;</a></h5>
 <p>Dieseltank des Kühlaggregats, 1 bis 5000</p>
 <div class="highlight"><pre><span></span><code>reefer_tank: 240
@@ -7023,7 +7054,7 @@ wall_sounds[]: "wall_stop|-"
 </code></pre></div>
 <p><em>Standard: 2</em></p>
 <h5 id="reefer-position"><code>reefer_position: x y z</code><a class="headerlink" href="#reefer-position" title="Permanent link">&para;</a></h5>
-<p>Lage des Kühlaggregats im Aufbau-Modell in Metern, von dort kommt das Geräusch: x nach rechts, y nach oben, z nach hinten. Bringt der Auflieger schon ein eigenes Kühlergeräusch mit, spielt das Plugin keines</p>
+<p>Lage des Kühlaggregats im Aufbau-Modell in Metern, von dort kommt das Geräusch: x nach rechts, y nach oben, z nach hinten</p>
 <div class="highlight"><pre><span></span><code>reefer_position: 0 2.8 -0.5
 </code></pre></div>
 <p><em>Standard: Mitte der Stirnwand, 1,2 m unter dem Dach; Zentralachsanhänger mit festem Aufbau links unter dem Aufbau vor der Achse</em></p>
