@@ -6779,24 +6779,24 @@ bed_area: 0.55;0.92;-0.61 : -0.55;0.92;-1.30
 <p>Material der Frontscheibe im Innenmodell (oder ihres Ersatzes), eine Zeile je Material. Die Flächen dieser Materialien geben die Wölbung der Frontscheibe für Dreck und Tropfen auf der Scheibe.</p>
 <p><em>Standard: kein Eintrag = Scheibe flach</em></p>
 <h3 id="waschduesen">WASCHDUESEN<a class="headerlink" href="#waschduesen" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>/def/vehicle/truck/xxxx/cabin/xxxx.v3def (Kabinen-Zubehör; gelesen wird jedes
-Zubehör des Lkw, das die Zeilen hat)
+<div class="highlight"><pre><span></span><code>/def/vehicle/truck/xxxx/cabin/xxxx.v3def (gleicher Ordner und Name
+wie die .sii der Kabine)
 </code></pre></div>
 <p>Die Scheibenwaschanlage spritzt dort auf die Frontscheibe, wo die Düsen hinzielen. Koordinaten sind die des Kabinenmodells, so wie ZModeler sie anzeigt; die Mod rechnet sie über den Locator "interior" des Kabinenmodells in den Innenraum um (ohne diesen Locator gelten sie als Koordinaten des Innenmodells).</p>
 <h4 id="waschduesen-art">ART<a class="headerlink" href="#waschduesen-art" title="Permanent link">&para;</a></h4>
 <h5 id="washer-fixed-wiper"><code>washer: fixed | wiper</code><a class="headerlink" href="#washer-fixed-wiper" title="Permanent link">&para;</a></h5>
 <p>fixed = feste Düsen (Motorhaube/Windlauf), wiper = Düsen im Wischblatt (Strahl dreht mit dem Arm)</p>
-<p><em>Standard: fixed</em></p>
+<p><em>Standard: wiper; ist die Lage fester Düsen angegeben (washer_spot[], washer[n], washer_uk[n]), fixed</em></p>
 <h5 id="washer_jets-single-double"><code>washer_jets: single | double</code><a class="headerlink" href="#washer_jets-single-double" title="Permanent link">&para;</a></h5>
 <p>single = ein Strahl je Düse, double = zwei Strahlen je Düse in V-Form</p>
-<p><em>Standard: single</em></p>
+<p><em>Standard: double</em></p>
 <h5 id="washer_jets_angle-grad-5-170"><code>washer_jets_angle: &lt;Grad 5 - 170&gt;</code><a class="headerlink" href="#washer_jets_angle-grad-5-170" title="Permanent link">&para;</a></h5>
 <p>Öffnung des V bei washer_jets: double</p>
 <p><em>Standard: zwei Auftreffstellen je 15 cm links/rechts</em></p>
 <h4 id="waschduesen-lage">LAGE<a class="headerlink" href="#waschduesen-lage" title="Permanent link">&para;</a></h4>
 <h5 id="washer_spot-xyz"><code>washer_spot[]: x;y;z</code><a class="headerlink" href="#washer_spot-xyz" title="Permanent link">&para;</a></h5>
 <p>Auftreffpunkt einer festen Düse auf der Scheibe, eine Zeile je Düse</p>
-<p><em>Standard: je Wischer ein Fleck von etwa 15 cm über dem ruhenden Blatt</em></p>
+<p><em>Standard (washer: fixed): je Wischer ein Fleck von etwa 15 cm über dem ruhenden Blatt</em></p>
 <h5 id="washern-xyz"><code>washer[n]: x;y;z</code><a class="headerlink" href="#washern-xyz" title="Permanent link">&para;</a></h5>
 <p>Lage der festen Düse n (n = 0, 1, 2 ...)</p>
 <h5 id="washer_spotn-xyz"><code>washer_spot[n]: x;y;z</code><a class="headerlink" href="#washer_spotn-xyz" title="Permanent link">&para;</a></h5>

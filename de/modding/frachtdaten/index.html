@@ -1192,11 +1192,22 @@
   
 </li>
       
+        
+          <li class="md-nav__item">
+  <a href="#7-frachtpapiere-gefahrgut" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        7. Frachtpapiere (Gefahrgut)
+
+    </span>
+  </a>
+  
+</li>
         <li class="md-nav__item">
-  <a href="#7-format" class="md-nav__link">
+  <a href="#8-format" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7. Format
+        8. Format
       
     </span>
   </a>
@@ -1450,11 +1461,22 @@
   
 </li>
       
+        
+          <li class="md-nav__item">
+  <a href="#7-frachtpapiere-gefahrgut" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        7. Frachtpapiere (Gefahrgut)
+
+    </span>
+  </a>
+  
+</li>
         <li class="md-nav__item">
-  <a href="#7-format" class="md-nav__link">
+  <a href="#8-format" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7. Format
+        8. Format
       
     </span>
   </a>
@@ -1565,7 +1587,18 @@
 <li>volume: ersetzt das Volumen je Einheit aus der Fracht-Definition des Spiels.</li>
 <li>unit_volume_factor: ersetzt den Faktor aus dem cargo_model_match. Kleiner als 1 heisst: ein Ladungsmodell sind 1 / Faktor Einheiten (0.1667 = 6 Einheiten). Teilladungen gibt es dann nur in ganzen Ladungsmodellen.</li>
 </ul>
-<h2 id="7-format">7. Format<a class="headerlink" href="#7-format" title="Permanent link">&para;</a></h2>
+<h2 id="7-frachtpapiere-gefahrgut">7. Frachtpapiere (Gefahrgut)<a class="headerlink" href="#7-frachtpapiere-gefahrgut" title="Permanent link">&para;</a></h2>
+<table class="kv">
+<tr><td><code>adr_line: "UN 1203 MOTOR SPIRIT, 3, II, (D/E)"</code></td><td>UN-Nummer und Benennung, Gefahrzettel, Verpackungsgruppe, Tunnelcode</td></tr>
+</table>
+
+<ul>
+<li>Die Angaben stehen auf dem Frachtbrief und dem Lieferschein im Fahrerhaus.</li>
+<li>Reihenfolge wie im Beispiel, durch Komma getrennt; die Zeile beginnt mit UN und vier Ziffern. Verpackungsgruppe (I, II oder III) und Tunnelcode in Klammern können fehlen.</li>
+<li>Ohne Zeile bleiben die Gefahrgutfelder auf den Papieren leer.</li>
+<li>mitgeliefert: alle ADR-Frachten des Spiels</li>
+</ul>
+<h2 id="8-format">8. Format<a class="headerlink" href="#8-format" title="Permanent link">&para;</a></h2>
 <p>schlüssel: wert</p>
 <ul>
 <li>ein Eintrag je Zeile, Leerzeichen um den Doppelpunkt erlaubt</li>
@@ -1626,6 +1659,27 @@ volume: 15.6
 # Einheiten je Ladungsmodell = 1 / Faktor (hier 1 Einheit je Modell)
 # units per cargo model = 1 / factor (here 1 unit per model)
 unit_volume_factor: 1
+</code></pre></div>
+</details>
+<details class="example">
+<summary>def/cargo/your_adr.v3def</summary>
+<div class="highlight"><pre><span></span><code># Fleet &amp; Road Realism - Beispiel: Gefahrgut
+# Fleet &amp; Road Realism - example: dangerous goods
+# Datei / file: /def/cargo/your_adr.v3def  (neben / next to /def/cargo/your_adr.sui)
+# Ueber jedem Eintrag steht die Beschreibung (# ...), der Eintrag selbst steht ohne #.
+# Above each entry is its description (# ...), the entry itself has no #.
+
+# Zuschlag auf den Frachtpreis in Prozent
+# surcharge on the freight price in percent
+surcharge: 25
+
+# Teilladung: single | pallet | whole  (whole = nur Komplettladung)
+# partial load: single | pallet | whole  (whole = full load only)
+load_unit: whole
+
+# Gefahrgutangaben fuer die Frachtpapiere: UN-Nummer und Benennung, Gefahrzettel, Verpackungsgruppe, Tunnelcode
+# dangerous goods details for the freight papers: UN number and name, danger label, packing group, tunnel code
+adr_line: "UN 1203 MOTOR SPIRIT, 3, II, (D/E)"
 </code></pre></div>
 </details>
 

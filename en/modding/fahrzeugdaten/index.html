@@ -6805,24 +6805,24 @@ bed_area: 0.55;0.92;-0.61 : -0.55;0.92;-1.30
 <p>material of the windshield in the interior model (or of its replacement), one line per material. The faces of these materials give the curvature of the windshield for dirt and drops on the glass.</p>
 <p><em>Default: no entry = flat glass</em></p>
 <h3 id="washer-nozzles">WASHER NOZZLES<a class="headerlink" href="#washer-nozzles" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code>/def/vehicle/truck/xxxx/cabin/xxxx.v3def (cabin accessory; every accessory of
-the truck that has the lines is read)
+<div class="highlight"><pre><span></span><code>/def/vehicle/truck/xxxx/cabin/xxxx.v3def (same folder and name as the
+.sii of the cabin)
 </code></pre></div>
 <p>The windshield washer sprays onto the windshield where the nozzles aim. Coordinates are those of the cabin model, as ZModeler shows them; the mod converts them into the interior through the locator "interior" of the cabin model (without this locator they count as interior model coordinates).</p>
 <h4 id="washer-nozzles-art">TYPE<a class="headerlink" href="#washer-nozzles-art" title="Permanent link">&para;</a></h4>
 <h5 id="washer-fixed-wiper"><code>washer: fixed | wiper</code><a class="headerlink" href="#washer-fixed-wiper" title="Permanent link">&para;</a></h5>
 <p>fixed = fixed nozzles (bonnet/cowl), wiper = nozzles in the wiper blade (jet turns with the arm)</p>
-<p><em>Default: fixed</em></p>
+<p><em>Default: wiper; if the position of fixed nozzles is given (washer_spot[], washer[n], washer_uk[n]), fixed</em></p>
 <h5 id="washer_jets-single-double"><code>washer_jets: single | double</code><a class="headerlink" href="#washer_jets-single-double" title="Permanent link">&para;</a></h5>
 <p>single = one jet per nozzle, double = two jets per nozzle in a V shape</p>
-<p><em>Default: single</em></p>
+<p><em>Default: double</em></p>
 <h5 id="washer_jets_angle-degrees-5-170"><code>washer_jets_angle: &lt;degrees 5 - 170&gt;</code><a class="headerlink" href="#washer_jets_angle-degrees-5-170" title="Permanent link">&para;</a></h5>
 <p>opening of the V with washer_jets: double</p>
 <p><em>Default: two spots 15 cm left/right each</em></p>
 <h4 id="washer-nozzles-lage">POSITION<a class="headerlink" href="#washer-nozzles-lage" title="Permanent link">&para;</a></h4>
 <h5 id="washer_spot-xyz"><code>washer_spot[]: x;y;z</code><a class="headerlink" href="#washer_spot-xyz" title="Permanent link">&para;</a></h5>
 <p>spot where a fixed nozzle hits the glass, one line per nozzle</p>
-<p><em>Default: per wiper a spot of about 15 cm above the resting blade</em></p>
+<p><em>Default (washer: fixed): per wiper a spot of about 15 cm above the resting blade</em></p>
 <h5 id="washern-xyz"><code>washer[n]: x;y;z</code><a class="headerlink" href="#washern-xyz" title="Permanent link">&para;</a></h5>
 <p>position of the fixed nozzle n (n = 0, 1, 2 ...)</p>
 <h5 id="washer_spotn-xyz"><code>washer_spot[n]: x;y;z</code><a class="headerlink" href="#washer_spotn-xyz" title="Permanent link">&para;</a></h5>
