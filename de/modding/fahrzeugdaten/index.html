@@ -3280,6 +3280,77 @@
     </nav>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#body-reefer" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        KÜHLAGGREGAT
+
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="KÜHLAGGREGAT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reefer-tank" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_tank: &lt;Liter&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-consumption" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_consumption: &lt;Liter je Stunde&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-consumption-frozen" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_consumption_frozen: &lt;Liter je Stunde&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_zones: &lt;1 - 3&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-position" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_position: x y z
+
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
         
         
       </ul>
@@ -5761,6 +5832,77 @@
     </nav>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#body-reefer" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        KÜHLAGGREGAT
+
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="KÜHLAGGREGAT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reefer-tank" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_tank: &lt;Liter&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-consumption" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_consumption: &lt;Liter je Stunde&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-consumption-frozen" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_consumption_frozen: &lt;Liter je Stunde&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_zones: &lt;1 - 3&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-position" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_position: x y z
+
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
         
         
       </ul>
@@ -6837,7 +6979,7 @@ wie die .sii der Kabine)
 <h5 id="body-collision_override"><code>collision_override: "/pfad/kollision.pmc"</code><a class="headerlink" href="#body-collision_override" title="Permanent link">&para;</a></h5>
 <p>andere Kollision für den Aufbau</p>
 <h5 id="wall_l_modeln-pfadwandpmd"><code>wall_l_model[n]: "/pfad/wand.pmd"</code><a class="headerlink" href="#wall_l_modeln-pfadwandpmd" title="Permanent link">&para;</a></h5>
-<p>Bordwand links, n = 0, 1, 2 … (ohne [n] = [0]); wall_r_ = rechts, wall_b_ = hinten. Modell und Länge gehören zusammen.</p>
+<p>Bordwand links, n = 0, 1, 2 … (ohne [n] = [0]); wall_r_ = rechts, wall_b_ = hinten. Modell und Länge gehören zusammen. Die Wand übernimmt Lack und Skin des Aufbaus, wenn ihr Material <code>eut2.truckpaint</code> nutzt.</p>
 <h5 id="wall_l_lengthn-meter"><code>wall_l_length[n]: Meter</code><a class="headerlink" href="#wall_l_lengthn-meter" title="Permanent link">&para;</a></h5>
 <p>Länge der Bordwand n</p>
 <p><strong>Aufbau-Modell</strong> (model_override, ohne die Wände):</p>
@@ -6858,6 +7000,33 @@ wie die .sii der Kabine)
 wall_sounds[]: "wall_stop|-"
 </code></pre></div>
 <p><em>Standard: /sound/lphd/dropside.bank#&lt;name&gt;</em></p>
+<h4 id="body-reefer">KÜHLAGGREGAT<a class="headerlink" href="#body-reefer" title="Permanent link">&para;</a></h4>
+<p>Jeder Aufbau mit <code>body_type: refrigerated</code> hat ein Kühlaggregat, das der Spieler ein- und ausschaltet. Ohne Einträge gelten die Standardwerte. Auch für Firmen- und Auftragsauflieger: dieselben Einträge in der .v3def neben der Aufbau-.sii.</p>
+<h5 id="reefer-tank"><code>reefer_tank: &lt;Liter&gt;</code><a class="headerlink" href="#reefer-tank" title="Permanent link">&para;</a></h5>
+<p>Dieseltank des Kühlaggregats, 1 bis 5000</p>
+<div class="highlight"><pre><span></span><code>reefer_tank: 240
+</code></pre></div>
+<p><em>Standard: 240</em></p>
+<h5 id="reefer-consumption"><code>reefer_consumption: &lt;Liter je Stunde&gt;</code><a class="headerlink" href="#reefer-consumption" title="Permanent link">&para;</a></h5>
+<p>Verbrauch je Stunde Spielzeit, leer und mit gekühlter Fracht, 0 bis 100</p>
+<div class="highlight"><pre><span></span><code>reefer_consumption: 2
+</code></pre></div>
+<p><em>Standard: 2</em></p>
+<h5 id="reefer-consumption-frozen"><code>reefer_consumption_frozen: &lt;Liter je Stunde&gt;</code><a class="headerlink" href="#reefer-consumption-frozen" title="Permanent link">&para;</a></h5>
+<p>Verbrauch je Stunde Spielzeit mit tiefgekühlter Fracht, 0 bis 100</p>
+<div class="highlight"><pre><span></span><code>reefer_consumption_frozen: 3.7
+</code></pre></div>
+<p><em>Standard: 3.7, mindestens reefer_consumption</em></p>
+<h5 id="reefer-zones"><code>reefer_zones: &lt;1 - 3&gt;</code><a class="headerlink" href="#reefer-zones" title="Permanent link">&para;</a></h5>
+<p>Zahl der Temperaturzonen, in die sich der Laderaum bei Teilladungen teilen lässt</p>
+<div class="highlight"><pre><span></span><code>reefer_zones: 2
+</code></pre></div>
+<p><em>Standard: 2</em></p>
+<h5 id="reefer-position"><code>reefer_position: x y z</code><a class="headerlink" href="#reefer-position" title="Permanent link">&para;</a></h5>
+<p>Lage des Kühlaggregats im Aufbau-Modell in Metern, von dort kommt das Geräusch: x nach rechts, y nach oben, z nach hinten. Bringt der Auflieger schon ein eigenes Kühlergeräusch mit, spielt das Plugin keines</p>
+<div class="highlight"><pre><span></span><code>reefer_position: 0 2.8 -0.5
+</code></pre></div>
+<p><em>Standard: Mitte der Stirnwand, 1,2 m unter dem Dach; Zentralachsanhänger mit festem Aufbau links unter dem Aufbau vor der Achse</em></p>
 <h3 id="firmenauflieger-fahrertour">FIRMENAUFLIEGER FAHRERTOUR<a class="headerlink" href="#firmenauflieger-fahrertour" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/vehicle/trailer/xxxx.v3def (neben der .sui)
 </code></pre></div>
@@ -7380,6 +7549,36 @@ anim_start: attached
 # "detached" erst ab 2 m Luecke zum naechsten Teil des eigenen Doubles
 # "detached" only from 2 m gap to the next part of the own double
 anim_distance: 2
+</code></pre></div>
+</details>
+<details class="example">
+<summary>def/vehicle/trailer_owned/your_reefer/body/your_body.v3def</summary>
+<div class="highlight"><pre><span></span><code># Fleet &amp; Road Realism - Beispiel: Aufbau mit Kuehlaggregat
+# Fleet &amp; Road Realism - example: body with reefer unit
+# Datei: gleicher Ordner und Name wie die Aufbau-.sii
+# File:  same folder and name as the body .sii
+#        /def/vehicle/trailer_owned/your_reefer/body/your_body.sii  -&gt;  your_body.v3def
+# Siehe README, "BODY" / see README, "BODY"
+
+# Dieseltank in Litern
+# diesel tank in litres
+reefer_tank: 240
+
+# Liter je Stunde Spielzeit, leer und mit gekuehlter Fracht
+# litres per hour of game time, empty and with chilled cargo
+reefer_consumption: 2
+
+# Liter je Stunde Spielzeit mit tiefgekuehlter Fracht
+# litres per hour of game time with frozen cargo
+reefer_consumption_frozen: 3.7
+
+# Temperaturzonen (1 - 3)
+# temperature zones (1 - 3)
+reefer_zones: 2
+
+# Lage des Aggregats im Aufbau-Modell in Metern (x rechts, y hoch, z hinten)
+# position of the unit in the body model in metres (x right, y up, z rear)
+reefer_position: 0 2.8 -0.5
 </code></pre></div>
 </details>
 <details class="example">

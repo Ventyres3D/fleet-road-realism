@@ -3280,6 +3280,77 @@
     </nav>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#body-reefer" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        REEFER UNIT
+
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="REEFER UNIT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reefer-tank" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_tank: &lt;litres&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-consumption" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_consumption: &lt;litres per hour&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-consumption-frozen" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_consumption_frozen: &lt;litres per hour&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_zones: &lt;1 - 3&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-position" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_position: x y z
+
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
         
         
       </ul>
@@ -5761,6 +5832,77 @@
     </nav>
   
 </li>
+          <li class="md-nav__item">
+  <a href="#body-reefer" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        REEFER UNIT
+
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="REEFER UNIT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reefer-tank" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_tank: &lt;litres&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-consumption" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_consumption: &lt;litres per hour&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-consumption-frozen" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_consumption_frozen: &lt;litres per hour&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-zones" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_zones: &lt;1 - 3&gt;
+
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reefer-position" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        reefer_position: x y z
+
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
         
         
       </ul>
@@ -6863,7 +7005,7 @@ bed_area: 0.55;0.92;-0.61 : -0.55;0.92;-1.30
 <h5 id="body-collision_override"><code>collision_override: "/path/collision.pmc"</code><a class="headerlink" href="#body-collision_override" title="Permanent link">&para;</a></h5>
 <p>different collision for the body</p>
 <h5 id="wall_l_modeln-pathwallpmd"><code>wall_l_model[n]: "/path/wall.pmd"</code><a class="headerlink" href="#wall_l_modeln-pathwallpmd" title="Permanent link">&para;</a></h5>
-<p>side wall left, n = 0, 1, 2 … (without [n] = [0]); wall_r_ = right, wall_b_ = rear. Model and length belong together.</p>
+<p>side wall left, n = 0, 1, 2 … (without [n] = [0]); wall_r_ = right, wall_b_ = rear. Model and length belong together. The wall takes over the paint and skin of the body if its material uses <code>eut2.truckpaint</code>.</p>
 <h5 id="wall_l_lengthn-metres"><code>wall_l_length[n]: metres</code><a class="headerlink" href="#wall_l_lengthn-metres" title="Permanent link">&para;</a></h5>
 <p>length of side wall n</p>
 <p><strong>Body model</strong> (model_override, without the walls):</p>
@@ -6884,6 +7026,33 @@ bed_area: 0.55;0.92;-0.61 : -0.55;0.92;-1.30
 wall_sounds[]: "wall_stop|-"
 </code></pre></div>
 <p><em>Default: /sound/lphd/dropside.bank#&lt;name&gt;</em></p>
+<h4 id="body-reefer">REEFER UNIT<a class="headerlink" href="#body-reefer" title="Permanent link">&para;</a></h4>
+<p>Every body with <code>body_type: refrigerated</code> has a reefer unit that the player switches on and off. Without entries the default values apply. Also for company and job trailers: the same entries in the .v3def next to the body .sii.</p>
+<h5 id="reefer-tank"><code>reefer_tank: &lt;litres&gt;</code><a class="headerlink" href="#reefer-tank" title="Permanent link">&para;</a></h5>
+<p>diesel tank of the reefer unit, 1 to 5000</p>
+<div class="highlight"><pre><span></span><code>reefer_tank: 240
+</code></pre></div>
+<p><em>Default: 240</em></p>
+<h5 id="reefer-consumption"><code>reefer_consumption: &lt;litres per hour&gt;</code><a class="headerlink" href="#reefer-consumption" title="Permanent link">&para;</a></h5>
+<p>consumption per hour of game time, empty and with chilled cargo, 0 to 100</p>
+<div class="highlight"><pre><span></span><code>reefer_consumption: 2
+</code></pre></div>
+<p><em>Default: 2</em></p>
+<h5 id="reefer-consumption-frozen"><code>reefer_consumption_frozen: &lt;litres per hour&gt;</code><a class="headerlink" href="#reefer-consumption-frozen" title="Permanent link">&para;</a></h5>
+<p>consumption per hour of game time with frozen cargo, 0 to 100</p>
+<div class="highlight"><pre><span></span><code>reefer_consumption_frozen: 3.7
+</code></pre></div>
+<p><em>Default: 3.7, at least reefer_consumption</em></p>
+<h5 id="reefer-zones"><code>reefer_zones: &lt;1 - 3&gt;</code><a class="headerlink" href="#reefer-zones" title="Permanent link">&para;</a></h5>
+<p>number of temperature zones the cargo space can be split into with partial loads</p>
+<div class="highlight"><pre><span></span><code>reefer_zones: 2
+</code></pre></div>
+<p><em>Default: 2</em></p>
+<h5 id="reefer-position"><code>reefer_position: x y z</code><a class="headerlink" href="#reefer-position" title="Permanent link">&para;</a></h5>
+<p>position of the reefer unit in the body model in metres, the sound comes from there: x to the right, y up, z to the rear. If the trailer already has a reefer sound of its own, the plugin plays none</p>
+<div class="highlight"><pre><span></span><code>reefer_position: 0 2.8 -0.5
+</code></pre></div>
+<p><em>Default: centre of the front wall, 1.2 m below the roof; centre-axle trailers with a fixed body: on the left below the body in front of the axle</em></p>
 <h3 id="company-trailer-driver-tours">COMPANY TRAILER DRIVER TOURS<a class="headerlink" href="#company-trailer-driver-tours" title="Permanent link">&para;</a></h3>
 <div class="highlight"><pre><span></span><code>/def/vehicle/trailer/xxxx.v3def (next to the .sui)
 </code></pre></div>
@@ -7406,6 +7575,36 @@ anim_start: attached
 # "detached" erst ab 2 m Luecke zum naechsten Teil des eigenen Doubles
 # "detached" only from 2 m gap to the next part of the own double
 anim_distance: 2
+</code></pre></div>
+</details>
+<details class="example">
+<summary>def/vehicle/trailer_owned/your_reefer/body/your_body.v3def</summary>
+<div class="highlight"><pre><span></span><code># Fleet &amp; Road Realism - Beispiel: Aufbau mit Kuehlaggregat
+# Fleet &amp; Road Realism - example: body with reefer unit
+# Datei: gleicher Ordner und Name wie die Aufbau-.sii
+# File:  same folder and name as the body .sii
+#        /def/vehicle/trailer_owned/your_reefer/body/your_body.sii  -&gt;  your_body.v3def
+# Siehe README, "BODY" / see README, "BODY"
+
+# Dieseltank in Litern
+# diesel tank in litres
+reefer_tank: 240
+
+# Liter je Stunde Spielzeit, leer und mit gekuehlter Fracht
+# litres per hour of game time, empty and with chilled cargo
+reefer_consumption: 2
+
+# Liter je Stunde Spielzeit mit tiefgekuehlter Fracht
+# litres per hour of game time with frozen cargo
+reefer_consumption_frozen: 3.7
+
+# Temperaturzonen (1 - 3)
+# temperature zones (1 - 3)
+reefer_zones: 2
+
+# Lage des Aggregats im Aufbau-Modell in Metern (x rechts, y hoch, z hinten)
+# position of the unit in the body model in metres (x right, y up, z rear)
+reefer_position: 0 2.8 -0.5
 </code></pre></div>
 </details>
 <details class="example">
