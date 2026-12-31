@@ -606,6 +606,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/defekte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Defekte am Fahrzeug
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/garage/" class="md-nav__link">
         
   
@@ -802,6 +830,90 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/angestellte-fahrer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Angestellte Fahrer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/reisebusse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reisebusse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/busfahrten/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Busfahrten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/wartezeiten/" class="md-nav__link">
         
   
@@ -810,6 +922,34 @@
     
   
     Öffnungszeiten und Wartezeiten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/lenkzeiten/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lenk- und Ruhezeiten
   
 
     
@@ -3632,6 +3772,62 @@
 
 
     Lkw-Maut
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reisebusdaten/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Reisebusse
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../defektdaten/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Defekte
 
 
 
@@ -6710,6 +6906,8 @@ swp_stop_angle: 90
 <p>Kennzeichen fest im Modell (ohne Kennzeichen-Locator des Spiels), z. B. bei Paketen mit echten, festen Kennzeichen am Fahrzeug</p>
 <div class="highlight"><pre><span></span><code>fixed_plate: "germany"
 fixed_plate: "germany|HN"
+fixed_plate: "germany|HN|HN AB 1234"
+fixed_plate: "germany|HN AB 1234"
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>Das Fahrzeug ist ab dem Kauf fest in diesem Land zugelassen: kein
 Kurzzeitkennzeichen, keine Zulassungspflicht. Kfz-Steuer nach den Regeln
@@ -6722,6 +6920,10 @@ das Kennzeichen im Manager.
 &lt;Kürzel&gt; = Zulassungsbezirk, so wie er im Zulassungsfenster steht; ohne
 Kürzel der Standardbezirk des Landes. Wichtig, wo die Steuer vom Bezirk
 abhängt (z. B. Polen, Rumänien, Frankreich).
+Der dritte Teil ist das Kennzeichen, wie es am Modell steht (höchstens 40
+Zeichen, nicht &lt; &gt; | @). Es steht dann auf den Plaketten, zum Beispiel der
+Umweltplakette, und in den Frachtpapieren. Die letzte Zeile ist die
+Kurzform: Der Bezirk kommt aus den Buchstaben am Anfang.
 Fahrzeuge, die schon im Besitz sind (Kurzzeit, abgemeldet oder in einem
 anderen Land zugelassen), werden einmal auf das Land umgeschrieben; die
 alte Steuer endet, Schadenfreiheitsklasse und Versicherung bleiben.

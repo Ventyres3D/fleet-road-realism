@@ -606,6 +606,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/defekte/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vehicle defects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/garage/" class="md-nav__link">
         
   
@@ -802,6 +830,90 @@
   
   
     <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/angestellte-fahrer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hired drivers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/reisebusse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Coaches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/busfahrten/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Coach trips
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../spieler/anleitungen/wartezeiten/" class="md-nav__link">
         
   
@@ -810,6 +922,34 @@
     
   
     Opening hours and waiting times
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../spieler/anleitungen/lenkzeiten/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Driving and rest times
   
 
     
@@ -3632,6 +3772,62 @@
 
 
     Truck tolls
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reisebusdaten/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Coaches
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../defektdaten/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Defects
 
 
 
@@ -6736,6 +6932,8 @@ swp_stop_angle: 90
 <p>plates fixed in the model (without the game's plate locator), e.g. for packs with real, fixed plates on the vehicle</p>
 <div class="highlight"><pre><span></span><code>fixed_plate: "germany"
 fixed_plate: "germany|HN"
+fixed_plate: "germany|HN|HN AB 1234"
+fixed_plate: "germany|HN AB 1234"
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>The vehicle is permanently registered in this country from the purchase:
 no temporary plate, no registration duty. Vehicle tax by the rules of
@@ -6748,6 +6946,10 @@ the plate in the manager.
 &lt;code&gt; = registration district as shown in the registration window;
 without code the default district of the country. Matters where the tax
 depends on the district (e.g. Poland, Romania, France).
+The third part is the plate text as shown on the model (40 characters at
+most, not &lt; &gt; | @). It is then used on the stickers, for example the
+emission sticker, and in the freight papers. The last line is the short
+form: the district is taken from the leading letters.
 Vehicles already owned (temporary, deregistered or registered in another
 country) are re-registered to the country once; the old tax ends, no-claims
 class and insurance stay.
